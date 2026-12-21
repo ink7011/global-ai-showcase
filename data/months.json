@@ -1,0 +1,18 @@
+[
+  {
+    "id": "2026-12",
+    "label": "December 2026",
+    "status": "published",
+    "project_count": 19,
+    "notes_url": "showcases/2026-12/README.md",
+    "index_url": "showcases/2026-12/index.json"
+  },
+  {
+    "id": "2027-01",
+    "label": "January 2027",
+    "status": "planned",
+    "project_count": 0,
+    "notes_url": null,
+    "index_url": null
+  }
+]

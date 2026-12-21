@@ -1,0 +1,1 @@
+export const VendorFilter = (vendors, selected) => `<label class="filter-field"><span>Vendor</span><select data-filter="vendor"><option value="all">All vendors</option>${vendors.map((vendor) => `<option value="${vendor.id}" ${vendor.id === selected ? 'selected' : ''}>${vendor.name}</option>`).join('')}</select></label>`;

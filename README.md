@@ -1,0 +1,73 @@
+# Global AI Showcase
+
+**A Monthly Archive of Frontier Foundation Model Capabilities.**
+
+> **Demo First. Evidence First. Global by Design.**
+
+Global AI Showcase is SHUAMONE's editorial archive of what approved frontier foundation models actually build. It is not a model leaderboard, product directory, or news feed. Each entry is a work with a source trail, a concrete model attribution, and the strongest available path to a live demo, video, or code.
+
+## Latest Monthly Showcase
+
+### [December 2026 — Demo First](showcases/2026-12/README.md)
+
+The first issue contains **19 traceable works** across interactive creation, 3D reconstruction, multimodal reasoning, coding and robotics. It intentionally prioritizes evidence over vendor balance: 12 entries are creator-reported and 7 are official showcases.
+
+- [Open the showcase locally](#run-locally) · GitHub Pages URL: `https://shuamone.github.io/global-ai-showcase/` after the first successful deployment
+- [Read the monthly capability notes](showcases/2026-12/README.md)
+- [Open the normalized project data](data/projects.json)
+
+## Featured Demos
+
+- [HELIOS STATION](https://ashutoshai.com/showcase/d/helios-station?launch=1) — a playable four-stage WebGL2 desert FPS documented as a Gemini Helium engineering build.
+- [Slopwater](https://games.tslop.org/slopwater/) — an underwater browser game shared as an early GPT-6.3 Astra build.
+- [Aftershock](https://www.spawn.co/@mattshumer/aftershock) — a browser destruction game attributed by its creator to GPT-6.3 Astra.
+- [OpenShanshui browser demo](https://flowith-ai.github.io/OpenShanshui/examples/web/) — a related open-source 3D work and reference for how evidence-rich case collection can link to source code.
+
+Live availability can change. The repository records the verification date and does not re-host third-party works.
+
+## Explore by Model
+
+[GPT-6.3 Astra](data/models.json), [Gemini Helium](data/models.json), Qwen, DeepSeek, GLM, Kimi, Hunyuan and MiniMax appear in the archive. The remaining approved model families are tracked as watchlist entries until a qualifying, source-backed work is collected.
+
+## Explore by Vendor
+
+The observation scope contains 15 approved foundation-model vendors across international and China regions. See the full [vendor database](data/vendors.json) and [model database](data/models.json). Vendor inclusion does not imply that every release or month will have a case.
+
+## Explore by Capability
+
+The site organizes work by capability rather than industry:
+
+- Coding & Engineering
+- Agentic Execution
+- 3D & Physical World
+- Multimodal Reasoning
+- Interactive Creation
+- Scientific & Technical
+
+## Evidence Policy
+
+Every project has a source URL and an evidence level: `official-confirmed`, `creator-reported`, `independently-verified`, or `community-reported`. Evidence level describes the attribution trail, not project quality. A creator's claim is preserved as a creator's claim; it is not rewritten as an independent benchmark. Unknown fields are `null`, not guesses.
+
+## Run Locally
+
+```bash
+npm install
+npm run dev
+npm run build
+npm run validate
+npm run check-links
+```
+
+The site is a Vite + vanilla JavaScript application. Content lives in JSON, and each month has its own archive index and capability report. GitHub Pages deployment is configured in `.github/workflows/deploy.yml`.
+
+## How to Contribute
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a project. We welcome original demos, source code, production notes and careful corrections. Please submit the primary source, explain what the foundation model actually did, and disclose multi-model workflows.
+
+## Ownership and Licensing
+
+Repository code, documentation and index data are MIT licensed in [LICENSE](LICENSE). Third-party works, names, images, videos and links remain owned by their respective creators; the repository license does not grant rights to copy or re-host them.
+
+## Maintainer
+
+SHUAMONE · [global-ai-showcase](https://github.com/shuamone/global-ai-showcase)

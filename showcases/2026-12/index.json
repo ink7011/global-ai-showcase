@@ -1,0 +1,28 @@
+{
+  "month": "2026-12",
+  "label": "December 2026",
+  "title": "December 2026 — Demo First",
+  "updated_at": "2026-12-21",
+  "project_ids": [
+    "2026-12-astra-launch-film",
+    "2026-12-astra-motion-sound",
+    "2026-12-aftershock",
+    "2026-12-slopwater",
+    "2026-12-sutro-baths",
+    "2026-12-crystal-palace",
+    "2026-12-racing-game",
+    "2026-12-cyberpunk-racer",
+    "2026-12-unreal-city-preview",
+    "2026-12-pause-dog",
+    "2026-12-tokyo-station",
+    "2026-12-helios-station",
+    "2026-12-robotics-antigravity",
+    "2026-12-qwen-agent",
+    "2026-12-deepseek-research-chat",
+    "2026-12-glm-open-deep-research",
+    "2026-12-kimi-code",
+    "2026-12-hunyuanworld-voyager",
+    "2026-12-minimax-mini-agent"
+  ],
+  "notes": "A deliberately small first archive: public works with traceable sources, not a vendor-balanced list. The collection distinguishes official showcases from creator-reported builds and does not treat a single demo as a general capability benchmark."
+}

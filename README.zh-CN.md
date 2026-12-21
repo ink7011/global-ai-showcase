@@ -1,0 +1,59 @@
+# Global AI Showcase
+
+**全球前沿基础模型能力的月度作品档案。**
+
+> **Demo First · Evidence First · Global by Design**
+
+Global AI Showcase 是 SHUAMONE 维护的基础模型作品索引。我们记录模型实际参与构建的作品、可运行 Demo、源码、制作过程和原始来源，而不是模型新闻、产品目录或排行榜。
+
+## 最新月度 Showcase
+
+### [2026 年 12 月 — Demo First](showcases/2026-12/README.zh-CN.md)
+
+首期收录 **19 个有来源链路的作品**，覆盖互动创作、3D 重建、多模态推理、编码和机器人工作流。首期优先保证证据质量，不为追求厂商数量平衡而虚构案例。
+
+- [本地运行 Showcase](#本地运行) · 首次部署成功后的网站地址：`https://shuamone.github.io/global-ai-showcase/`
+- [阅读月度能力观察](showcases/2026-12/README.zh-CN.md)
+- [查看统一项目数据](data/projects.json)
+
+## 精选 Demo
+
+- [HELIOS STATION](https://ashutoshai.com/showcase/d/helios-station?launch=1)：使用 Gemini Helium 进行工程协作说明的可玩 WebGL2 沙漠 FPS。
+- [Slopwater](https://games.tslop.org/slopwater/)：与 GPT-6.3 Astra 相关的水下浏览器游戏。
+- [Aftershock](https://www.spawn.co/@mattshumer/aftershock)：作者将其归因于 GPT-6.3 Astra 的浏览器破坏游戏。
+- [OpenShanshui 浏览器 Demo](https://flowith-ai.github.io/OpenShanshui/examples/web/)：一个开源 3D 作品，也可作为证据链收集方式的参考。
+
+第三方 Demo 的可用性可能变化；仓库只记录来源和核验时间，不下载或重新托管第三方作品。
+
+## 按模型、厂商和能力浏览
+
+- [模型数据库](data/models.json)：列出批准范围内的模型系列、官方模型页面、文档和观察状态。
+- [厂商数据库](data/vendors.json)：列出 15 家批准观察的基础模型厂商。
+- [项目数据库](data/projects.json)：包含统一字段、来源 URL、证据等级和核验状态。
+- 能力分类：Coding & Engineering、Agentic Execution、3D & Physical World、Multimodal Reasoning、Interactive Creation、Scientific & Technical。
+
+厂商进入观察范围不代表每个版本或每个月都必须有案例。没有可靠作品时，宁可保持 watchlist，也不补写未经证实的内容。
+
+## 证据规范
+
+每个案例都必须有来源 URL 和证据等级：`official-confirmed`、`creator-reported`、`independently-verified` 或 `community-reported`。证据等级描述来源和模型归因的可信度，不是作品质量排名。作者自述不会被改写成独立评测；未知字段使用 `null`，不猜测。
+
+## 本地运行
+
+```bash
+npm install
+npm run dev
+npm run build
+npm run validate
+npm run check-links
+```
+
+网站使用 Vite、原生 JavaScript、CSS 和 JSON。月度内容在 `showcases/YYYY-MM/` 下独立维护；GitHub Pages 部署配置位于 `.github/workflows/deploy.yml`。
+
+## 如何贡献
+
+提交前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。欢迎真实 Demo、源码、制作过程和谨慎的更正。请提供原始来源，说明基础模型具体承担了什么工作，并披露多模型协作。
+
+## 许可与版权
+
+仓库自有代码、文档和索引数据使用 [LICENSE](LICENSE) 中的 MIT License。第三方作品、名称、图片、视频和链接的版权仍属于原作者，仓库许可证不授予复制或重新托管权利。

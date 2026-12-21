@@ -1,0 +1,1 @@
+export const ModelFilter = (models, selected) => `<label class="filter-field"><span>Model</span><select data-filter="model"><option value="all">All models</option>${models.map((model) => `<option value="${model.id}" ${model.id === selected ? 'selected' : ''}>${model.name}</option>`).join('')}</select></label>`;

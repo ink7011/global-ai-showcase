@@ -1,0 +1,19 @@
+# Global AI Showcase
+
+Global AI Showcase is a monthly archive of what approved frontier foundation models actually build. It is maintained by SHUAMONE.
+
+## Canonical data
+
+- [Vendors](data/vendors.json): the approved observation scope.
+- [Models](data/models.json): foundation model families and official references.
+- [Projects](data/projects.json): normalized project records.
+- [Months](data/months.json): monthly archive index.
+- [December 2026 showcase](showcases/2026-12/index.json): the first monthly unit.
+
+## Evidence policy
+
+Every project has an evidence level, a source URL and a verification status. A creator report is not an independent benchmark. Missing facts are null rather than guessed. The collection is an index, not a claim that every model can perform every task shown.
+
+## Scope
+
+Approved vendors: OpenAI, Google DeepMind, Anthropic, xAI, Meta, Mistral AI, Amazon, NVIDIA, Cohere, DeepSeek, Alibaba, Z.ai, Moonshot AI, Tencent and MiniMax.

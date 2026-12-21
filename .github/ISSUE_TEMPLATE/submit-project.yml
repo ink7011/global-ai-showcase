@@ -1,0 +1,51 @@
+name: Submit a project
+description: Suggest a foundation-model project with primary evidence.
+title: "[Project] "
+labels: [submission]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please submit an actual work, not a model announcement or a generic product directory entry.
+  - type: input
+    id: title
+    attributes:
+      label: Project title
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Foundation model and vendor
+      placeholder: Model family — approved vendor
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Primary source URL
+      description: Original post, project page, repository or official showcase.
+    validations:
+      required: true
+  - type: input
+    id: demo
+    attributes:
+      label: Live demo, video or GitHub URL
+  - type: textarea
+    id: contribution
+    attributes:
+      label: What did the model do?
+      description: Describe the concrete model contribution and the evidence for attribution.
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: Evidence level
+      options:
+        - official-confirmed
+        - creator-reported
+        - independently-verified
+        - community-reported
+    validations:
+      required: true

@@ -1,0 +1,17 @@
+[
+  {"id":"openai","name":"OpenAI","region":"International","country":"United States","official_url":"https://openai.com/","observation_status":"active"},
+  {"id":"google-deepmind","name":"Google DeepMind","region":"International","country":"United States / United Kingdom","official_url":"https://deepmind.google/","observation_status":"active"},
+  {"id":"anthropic","name":"Anthropic","region":"International","country":"United States","official_url":"https://www.anthropic.com/","observation_status":"active"},
+  {"id":"xai","name":"xAI","region":"International","country":"United States","official_url":"https://x.ai/","observation_status":"active"},
+  {"id":"meta","name":"Meta","region":"International","country":"United States","official_url":"https://www.llama.com/","observation_status":"active"},
+  {"id":"mistral-ai","name":"Mistral AI","region":"International","country":"France","official_url":"https://mistral.ai/","observation_status":"active"},
+  {"id":"amazon","name":"Amazon","region":"International","country":"United States","official_url":"https://aws.amazon.com/ai/generative-ai/nova/","observation_status":"active"},
+  {"id":"nvidia","name":"NVIDIA","region":"International","country":"United States","official_url":"https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/","observation_status":"active"},
+  {"id":"cohere","name":"Cohere","region":"International","country":"Canada","official_url":"https://cohere.com/","observation_status":"active"},
+  {"id":"deepseek","name":"DeepSeek","region":"China","country":"China","official_url":"https://www.deepseek.com/","observation_status":"active"},
+  {"id":"alibaba","name":"Alibaba","region":"China","country":"China","official_url":"https://qwenlm.github.io/","observation_status":"active"},
+  {"id":"z-ai","name":"Z.ai","region":"China","country":"China","official_url":"https://z.ai/","observation_status":"active"},
+  {"id":"moonshot-ai","name":"Moonshot AI","region":"China","country":"China","official_url":"https://www.moonshot.cn/","observation_status":"active"},
+  {"id":"tencent","name":"Tencent","region":"China","country":"China","official_url":"https://hunyuan.tencent.com/","observation_status":"active"},
+  {"id":"minimax","name":"MiniMax","region":"China","country":"China","official_url":"https://www.minimaxi.com/","observation_status":"active"}
+]
