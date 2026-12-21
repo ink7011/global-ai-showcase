@@ -12,7 +12,7 @@ Global AI Showcase is SHUAMONE's editorial archive of what approved frontier fou
 
 The first issue contains **19 traceable works** across interactive creation, 3D reconstruction, multimodal reasoning, coding and robotics. The observation scope covers 15 approved vendors; 8 currently have qualifying showcase cases. The collection does not balance vendor counts by inventing or removing work. One archive record has no qualifying work preview and is labelled accordingly; it is preserved after visually available work.
 
-- [Open the showcase locally](#run-locally) · GitHub Pages URL: `https://ink7011.github.io/global-ai-showcase/` after the first successful deployment
+- [Live Website](https://ink7011.github.io/global-ai-showcase/) · [GitHub Repository](https://github.com/ink7011/global-ai-showcase)
 - [Read the monthly capability notes](showcases/2026-12/README.md)
 - [Open the normalized project data](data/projects.json)
 - [View the media manifest](data/media-assets.json) · [Media and evidence audit](showcases/2026-12/V2-AUDIT.md) · [Attribution report](data/attribution-evidence-report.json)
