@@ -27,8 +27,8 @@ const locationOptions = () => [...new Set([
 const header = () => `
   <header class="site-header wrap">
     <a class="brand" href="./" aria-label="Global AI Showcase home"><span class="brand-mark">◎</span><span>GLOBAL AI<br><b>SHOWCASE</b></span></a>
-    <nav class="site-nav"><a href="#archive">Archive</a><a href="#about">About</a><a href="https://github.com/shuamone/global-ai-showcase" target="_blank" rel="noreferrer">GitHub ↗</a></nav>
-    <a class="language-link" href="https://github.com/shuamone/global-ai-showcase/blob/main/README.zh-CN.md" target="_blank" rel="noreferrer">中文</a>
+    <nav class="site-nav"><a href="#archive">Archive</a><a href="#about">About</a><a href="https://github.com/ink7011/global-ai-showcase" target="_blank" rel="noreferrer">GitHub ↗</a></nav>
+    <a class="language-link" href="https://github.com/ink7011/global-ai-showcase/blob/main/README.zh-CN.md" target="_blank" rel="noreferrer">中文</a>
   </header>
 `;
 
@@ -67,11 +67,11 @@ const capabilityRail = () => {
 const about = () => `
   <section class="about-section wrap" id="about">
     <div class="about-label"><span class="eyebrow">THE PRINCIPLE</span><strong>Demo first.<br>Evidence first.<br>Global by design.</strong></div>
-    <div class="about-copy"><p>Global AI Showcase is not a model leaderboard or a product directory. It is a monthly record of the work frontier foundation models help make — with runnable entry points, original sources and a clear line between what is shown and what is claimed.</p><a href="https://github.com/shuamone/global-ai-showcase/blob/main/CONTRIBUTING.md" target="_blank" rel="noreferrer" class="text-link">Read the contribution guide <span>↗</span></a></div>
+    <div class="about-copy"><p>Global AI Showcase is not a model leaderboard or a product directory. It is a monthly record of the work frontier foundation models help make — with runnable entry points, original sources and a clear line between what is shown and what is claimed.</p><a href="https://github.com/ink7011/global-ai-showcase/blob/main/CONTRIBUTING.md" target="_blank" rel="noreferrer" class="text-link">Read the contribution guide <span>↗</span></a></div>
   </section>
 `;
 
-const footer = () => `<footer class="site-footer wrap"><span>SHUAMONE / GLOBAL AI SHOWCASE</span><span>Updated 21 DEC 2026</span><a href="https://github.com/shuamone/global-ai-showcase/blob/main/README.zh-CN.md" target="_blank" rel="noreferrer">中文 README ↗</a></footer>`;
+const footer = () => `<footer class="site-footer wrap"><span>SHUAMONE / GLOBAL AI SHOWCASE</span><span>Updated 21 DEC 2026</span><a href="https://github.com/ink7011/global-ai-showcase/blob/main/README.zh-CN.md" target="_blank" rel="noreferrer">中文 README ↗</a></footer>`;
 
 const render = () => {
   if (!state.data) {

@@ -12,7 +12,7 @@ Global AI Showcase 是 SHUAMONE 维护的基础模型作品索引。我们记录
 
 首期收录 **19 个有来源链路的作品**，覆盖互动创作、3D 重建、多模态推理、编码和机器人工作流。首期优先保证证据质量，不为追求厂商数量平衡而虚构案例。
 
-- [本地运行 Showcase](#本地运行) · 首次部署成功后的网站地址：`https://shuamone.github.io/global-ai-showcase/`
+- [本地运行 Showcase](#本地运行) · 首次部署成功后的网站地址：`https://ink7011.github.io/global-ai-showcase/`
 - [阅读月度能力观察](showcases/2026-12/README.zh-CN.md)
 - [查看统一项目数据](data/projects.json)
 

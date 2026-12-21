@@ -12,7 +12,7 @@ Global AI Showcase is SHUAMONE's editorial archive of what approved frontier fou
 
 The first issue contains **19 traceable works** across interactive creation, 3D reconstruction, multimodal reasoning, coding and robotics. It intentionally prioritizes evidence over vendor balance: 12 entries are creator-reported and 7 are official showcases.
 
-- [Open the showcase locally](#run-locally) · GitHub Pages URL: `https://shuamone.github.io/global-ai-showcase/` after the first successful deployment
+- [Open the showcase locally](#run-locally) · GitHub Pages URL: `https://ink7011.github.io/global-ai-showcase/` after the first successful deployment
 - [Read the monthly capability notes](showcases/2026-12/README.md)
 - [Open the normalized project data](data/projects.json)
 
@@ -70,4 +70,4 @@ Repository code, documentation and index data are MIT licensed in [LICENSE](LICE
 
 ## Maintainer
 
-SHUAMONE · [global-ai-showcase](https://github.com/shuamone/global-ai-showcase)
+SHUAMONE · [global-ai-showcase](https://github.com/ink7011/global-ai-showcase)
