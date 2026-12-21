@@ -8,6 +8,7 @@
     "dev": "vite",
     "build": "node scripts/build.mjs",
     "validate": "node scripts/validate.mjs",
+    "test": "node scripts/test-filters.mjs",
     "check-links": "node scripts/check-links.mjs",
     "preview": "vite preview"
   },

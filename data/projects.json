@@ -29,7 +29,44 @@
     "verification_status": "link-checked",
     "featured": true,
     "collected_at": "2026-12-21",
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-21",
+    "showcase_type": "model_created_work",
+    "source_identity": "Official",
+    "attribution_evidence": "official-confirmed",
+    "availability_status": "video_only",
+    "reproducibility": "not_reproducible",
+    "event_date": "2026-12-11",
+    "discovered_at": "2026-12-21",
+    "added_at": "2026-12-21",
+    "preview_type": "video",
+    "media_types": [
+      "image",
+      "video",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg",
+      "alt": "The launch film GPT-6.3 Astra made itself — work preview"
+    },
+    "gallery": [],
+    "video": {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4",
+      "platform": "X",
+      "poster_url": "https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg",
+      "duration": null
+    },
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-21"
+    },
+    "technical_documentation_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "paper_url": null,
+    "media_source_url": "https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-21"
   },
   {
     "id": "2026-12-astra-motion-sound",
@@ -61,7 +98,44 @@
     "verification_status": "link-checked",
     "featured": true,
     "collected_at": "2026-12-21",
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-21",
+    "showcase_type": "official_capability_demo",
+    "source_identity": "Official",
+    "attribution_evidence": "official-confirmed",
+    "availability_status": "video_only",
+    "reproducibility": "not_reproducible",
+    "event_date": "2026-12-11",
+    "discovered_at": "2026-12-21",
+    "added_at": "2026-12-21",
+    "preview_type": "video",
+    "media_types": [
+      "image",
+      "video",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HZSqgcpa8AAqene.jpg",
+      "alt": "Astra perceives motion and sound — work preview"
+    },
+    "gallery": [],
+    "video": {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2131477596219289600/vid/avc1/1920x1080/Gi2SmQnTA5S66VSE.mp4",
+      "platform": "X",
+      "poster_url": "https://pbs.twimg.com/media/HZSqgcpa8AAqene.jpg",
+      "duration": null
+    },
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-21"
+    },
+    "technical_documentation_url": "https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.3-astra",
+    "paper_url": null,
+    "media_source_url": "https://pbs.twimg.com/media/HZSqgcpa8AAqene.jpg",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-21"
   },
   {
     "id": "2026-12-aftershock",
@@ -94,7 +168,45 @@
     "verification_status": "link-checked",
     "featured": true,
     "collected_at": "2026-12-21",
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-21",
+    "showcase_type": "third_party_application",
+    "source_identity": "Creator",
+    "attribution_evidence": "creator-reported",
+    "availability_status": "live",
+    "reproducibility": "unknown",
+    "event_date": "2026-12-11",
+    "discovered_at": "2026-12-21",
+    "added_at": "2026-12-21",
+    "preview_type": "live_demo",
+    "media_types": [
+      "image",
+      "video",
+      "live_demo",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://img.youtube.com/vi/-pgxbOjHsNA/hqdefault.jpg",
+      "alt": "Aftershock — a destruction game — work preview"
+    },
+    "gallery": [],
+    "video": {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=-pgxbOjHsNA",
+      "platform": "YouTube",
+      "poster_url": "https://img.youtube.com/vi/-pgxbOjHsNA/hqdefault.jpg",
+      "duration": null
+    },
+    "demo": {
+      "url": "https://www.spawn.co/@mattshumer/aftershock",
+      "status": "live",
+      "checked_at": "2026-12-21"
+    },
+    "technical_documentation_url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/aftershock-destruction-game.md",
+    "paper_url": null,
+    "media_source_url": "https://img.youtube.com/vi/-pgxbOjHsNA/hqdefault.jpg",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-21"
   },
   {
     "id": "2026-12-slopwater",
@@ -126,7 +238,45 @@
     "verification_status": "link-checked",
     "featured": true,
     "collected_at": "2026-12-21",
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-21",
+    "showcase_type": "third_party_application",
+    "source_identity": "Creator",
+    "attribution_evidence": "creator-reported",
+    "availability_status": "live",
+    "reproducibility": "unknown",
+    "event_date": "2026-12-11",
+    "discovered_at": "2026-12-21",
+    "added_at": "2026-12-21",
+    "preview_type": "live_demo",
+    "media_types": [
+      "image",
+      "video",
+      "live_demo",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131472570616872960/img/RR8bFsgGu0tM-SBu.jpg",
+      "alt": "Slopwater — an underwater browser game — work preview"
+    },
+    "gallery": [],
+    "video": {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2131472570616872960/vid/avc1/1920x1080/_X_8zK0qo-8kqpOy.mp4",
+      "platform": "X",
+      "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2131472570616872960/img/RR8bFsgGu0tM-SBu.jpg",
+      "duration": null
+    },
+    "demo": {
+      "url": "https://games.tslop.org/slopwater/",
+      "status": "live",
+      "checked_at": "2026-12-21"
+    },
+    "technical_documentation_url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/slopwater-underwater-game.md",
+    "paper_url": null,
+    "media_source_url": "https://pbs.twimg.com/amplify_video_thumb/2131472570616872960/img/RR8bFsgGu0tM-SBu.jpg",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-21"
   },
   {
     "id": "2026-12-sutro-baths",
@@ -160,7 +310,44 @@
     "verification_status": "link-checked",
     "featured": false,
     "collected_at": "2026-12-21",
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-21",
+    "showcase_type": "third_party_application",
+    "source_identity": "Creator",
+    "attribution_evidence": "creator-reported",
+    "availability_status": "video_only",
+    "reproducibility": "unknown",
+    "event_date": "2026-12-11",
+    "discovered_at": "2026-12-21",
+    "added_at": "2026-12-21",
+    "preview_type": "video",
+    "media_types": [
+      "image",
+      "video",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131468268355637248/img/okEkGGGRp1eaJiaX.jpg",
+      "alt": "Sutro Baths rebuilt in Blender — work preview"
+    },
+    "gallery": [],
+    "video": {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2131468268355637248/vid/avc1/3840x2160/vb9_BpydymmBVX1I.mp4",
+      "platform": "X",
+      "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2131468268355637248/img/okEkGGGRp1eaJiaX.jpg",
+      "duration": null
+    },
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-21"
+    },
+    "technical_documentation_url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/sutro-baths-blender-6-3.md",
+    "paper_url": null,
+    "media_source_url": "https://pbs.twimg.com/amplify_video_thumb/2131468268355637248/img/okEkGGGRp1eaJiaX.jpg",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-21"
   },
   {
     "id": "2026-12-crystal-palace",
@@ -194,7 +381,44 @@
     "verification_status": "link-checked",
     "featured": false,
     "collected_at": "2026-12-21",
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-21",
+    "showcase_type": "third_party_application",
+    "source_identity": "Creator",
+    "attribution_evidence": "creator-reported",
+    "availability_status": "video_only",
+    "reproducibility": "unknown",
+    "event_date": "2026-12-11",
+    "discovered_at": "2026-12-21",
+    "added_at": "2026-12-21",
+    "preview_type": "video",
+    "media_types": [
+      "image",
+      "video",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131286426536792064/img/DxmP4aAt6yYkazbw.jpg",
+      "alt": "Crystal Palace rebuilt in Blender — work preview"
+    },
+    "gallery": [],
+    "video": {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2131286426536792064/vid/avc1/3840x1608/dYgVMHcPYODKeDGC.mp4",
+      "platform": "X",
+      "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2131286426536792064/img/DxmP4aAt6yYkazbw.jpg",
+      "duration": null
+    },
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-21"
+    },
+    "technical_documentation_url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/crystal-palace-blender-6-3.md",
+    "paper_url": null,
+    "media_source_url": "https://pbs.twimg.com/amplify_video_thumb/2131286426536792064/img/DxmP4aAt6yYkazbw.jpg",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-21"
   },
   {
     "id": "2026-12-racing-game",
@@ -227,7 +451,37 @@
     "verification_status": "link-checked",
     "featured": false,
     "collected_at": "2026-12-21",
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-21",
+    "showcase_type": "third_party_application",
+    "source_identity": "Creator",
+    "attribution_evidence": "creator-reported",
+    "availability_status": "source_only",
+    "reproducibility": "unknown",
+    "event_date": "2026-12-11",
+    "discovered_at": "2026-12-21",
+    "added_at": "2026-12-21",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131466621113769984/img/q5mB70q-CNTTHPx4.jpg",
+      "alt": "A racing game from one prompt — work preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-21"
+    },
+    "technical_documentation_url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/linea-gt-racing-game.md",
+    "paper_url": null,
+    "media_source_url": "https://pbs.twimg.com/amplify_video_thumb/2131466621113769984/img/q5mB70q-CNTTHPx4.jpg",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-21"
   },
   {
     "id": "2026-12-cyberpunk-racer",
@@ -265,7 +519,44 @@
     "verification_status": "link-checked",
     "featured": false,
     "collected_at": "2026-12-21",
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-21",
+    "showcase_type": "third_party_application",
+    "source_identity": "Creator",
+    "attribution_evidence": "creator-reported",
+    "availability_status": "video_only",
+    "reproducibility": "unknown",
+    "event_date": "2026-12-13",
+    "discovered_at": "2026-12-21",
+    "added_at": "2026-12-21",
+    "preview_type": "video",
+    "media_types": [
+      "image",
+      "video",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2132060914308296704/img/q8YVMCaWcyeIChzf.jpg",
+      "alt": "An open-world racing game turned cyberpunk city — work preview"
+    },
+    "gallery": [],
+    "video": {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2132060914308296704/vid/avc1/2560x1440/c-qkoYNE-DKCtyOa.mp4",
+      "platform": "X",
+      "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132060914308296704/img/q8YVMCaWcyeIChzf.jpg",
+      "duration": null
+    },
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-21"
+    },
+    "technical_documentation_url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/tokengremlin-112460.md",
+    "paper_url": null,
+    "media_source_url": "https://pbs.twimg.com/amplify_video_thumb/2132060914308296704/img/q8YVMCaWcyeIChzf.jpg",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-21"
   },
   {
     "id": "2026-12-unreal-city-preview",
@@ -301,7 +592,44 @@
     "verification_status": "link-checked",
     "featured": false,
     "collected_at": "2026-12-21",
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-21",
+    "showcase_type": "third_party_application",
+    "source_identity": "Creator",
+    "attribution_evidence": "creator-reported",
+    "availability_status": "video_only",
+    "reproducibility": "unknown",
+    "event_date": "2026-12-12",
+    "discovered_at": "2026-12-21",
+    "added_at": "2026-12-21",
+    "preview_type": "video",
+    "media_types": [
+      "image",
+      "video",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131709398519336960/img/51x6o_nHbwnjgIw5.jpg",
+      "alt": "A 12-hour Unreal, fal and Blender preview — work preview"
+    },
+    "gallery": [],
+    "video": {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2131709398519336960/vid/avc1/1920x1080/Ft0wmp2EpYnzIVfR.mp4",
+      "platform": "X",
+      "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2131709398519336960/img/51x6o_nHbwnjgIw5.jpg",
+      "duration": null
+    },
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-21"
+    },
+    "technical_documentation_url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/xikhar-960467.md",
+    "paper_url": null,
+    "media_source_url": "https://pbs.twimg.com/amplify_video_thumb/2131709398519336960/img/51x6o_nHbwnjgIw5.jpg",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-21"
   },
   {
     "id": "2026-12-pause-dog",
@@ -333,7 +661,37 @@
     "verification_status": "link-checked",
     "featured": false,
     "collected_at": "2026-12-21",
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-21",
+    "showcase_type": "third_party_application",
+    "source_identity": "Creator",
+    "attribution_evidence": "creator-reported",
+    "availability_status": "source_only",
+    "reproducibility": "unknown",
+    "event_date": "2026-12-12",
+    "discovered_at": "2026-12-21",
+    "added_at": "2026-12-21",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131841008300101632/img/EgRuwue5uhBOBeKM.jpg",
+      "alt": "A dog that disappears when you pause — work preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-21"
+    },
+    "technical_documentation_url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/elizaveta-ai-118479.md",
+    "paper_url": null,
+    "media_source_url": "https://pbs.twimg.com/amplify_video_thumb/2131841008300101632/img/EgRuwue5uhBOBeKM.jpg",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-21"
   },
   {
     "id": "2026-12-tokyo-station",
@@ -367,7 +725,44 @@
     "verification_status": "link-checked",
     "featured": false,
     "collected_at": "2026-12-21",
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-21",
+    "showcase_type": "third_party_application",
+    "source_identity": "Creator",
+    "attribution_evidence": "creator-reported",
+    "availability_status": "video_only",
+    "reproducibility": "unknown",
+    "event_date": "2026-12-12",
+    "discovered_at": "2026-12-21",
+    "added_at": "2026-12-21",
+    "preview_type": "video",
+    "media_types": [
+      "image",
+      "video",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2131705034618687488/img/QBH0ZxNgX7XSuPoT.jpg",
+      "alt": "A Tokyo station platform in Three.js — work preview"
+    },
+    "gallery": [],
+    "video": {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2131705034618687488/vid/avc1/1920x1080/FhoRIlmLBWhXcTNN.mp4",
+      "platform": "X",
+      "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2131705034618687488/img/QBH0ZxNgX7XSuPoT.jpg",
+      "duration": null
+    },
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-21"
+    },
+    "technical_documentation_url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/norio-871262.md",
+    "paper_url": null,
+    "media_source_url": "https://pbs.twimg.com/amplify_video_thumb/2131705034618687488/img/QBH0ZxNgX7XSuPoT.jpg",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-21"
   },
   {
     "id": "2026-12-helios-station",
@@ -407,7 +802,38 @@
     "verification_status": "link-checked",
     "featured": true,
     "collected_at": "2026-12-21",
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-21",
+    "showcase_type": "third_party_application",
+    "source_identity": "Creator",
+    "attribution_evidence": "creator-reported",
+    "availability_status": "live",
+    "reproducibility": "partially_documented",
+    "event_date": "2026-12-18",
+    "discovered_at": "2026-12-21",
+    "added_at": "2026-12-21",
+    "preview_type": "live_demo",
+    "media_types": [
+      "image",
+      "live_demo",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://ashutoshai.com/showcase/media/guides/helios-station/og.jpg",
+      "alt": "HELIOS STATION — work preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": "https://ashutoshai.com/showcase/d/helios-station?launch=1",
+      "status": "live",
+      "checked_at": "2026-12-21"
+    },
+    "technical_documentation_url": "https://ashutoshai.com/showcase/guides/helios-station",
+    "paper_url": null,
+    "media_source_url": "https://ashutoshai.com/showcase/media/guides/helios-station/og.jpg",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-21"
   },
   {
     "id": "2026-12-robotics-antigravity",
@@ -446,7 +872,44 @@
     "verification_status": "link-checked",
     "featured": false,
     "collected_at": "2026-12-21",
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-21",
+    "showcase_type": "official_capability_demo",
+    "source_identity": "Official",
+    "attribution_evidence": "official-confirmed",
+    "availability_status": "video_only",
+    "reproducibility": "partially_documented",
+    "event_date": "2026-12-18",
+    "discovered_at": "2026-12-21",
+    "added_at": "2026-12-21",
+    "preview_type": "video",
+    "media_types": [
+      "image",
+      "video",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-1200x600.png",
+      "alt": "Robotics & Hardware Engineering with Gemini Helium — work preview"
+    },
+    "gallery": [],
+    "video": {
+      "type": "video",
+      "url": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/original_videos/Antigravity_Robotics_Task_Studio_in_MuJoCo_Studio_Sidecar_organize_to_drawers_ya.mp4",
+      "platform": "Google Cloud",
+      "poster_url": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-1200x600.png",
+      "duration": null
+    },
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-21"
+    },
+    "technical_documentation_url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+    "paper_url": null,
+    "media_source_url": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-1200x600.png",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-21"
   },
   {
     "id": "2026-12-qwen-agent",
@@ -474,7 +937,7 @@
       "MCP",
       "Code Interpreter"
     ],
-    "cover_url": "https://qianwen-res.oss-accelerate-overseas.aliyuncs.com/logo_qwen_agent.png",
+    "cover_url": null,
     "demo_url": null,
     "guide_url": "https://qwenlm.github.io/Qwen-Agent/en/",
     "github_url": "https://github.com/QwenLM/Qwen-Agent",
@@ -484,7 +947,36 @@
     "verification_status": "link-checked",
     "featured": true,
     "collected_at": "2026-12-21",
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-21",
+    "showcase_type": "developer_tooling",
+    "source_identity": "Official",
+    "attribution_evidence": "official-confirmed",
+    "availability_status": "source_only",
+    "reproducibility": "partially_documented",
+    "event_date": "2026-12-21",
+    "discovered_at": "2026-12-21",
+    "added_at": "2026-12-21",
+    "preview_type": "unavailable",
+    "media_types": [
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "unavailable",
+      "url": null,
+      "alt": "Preview unavailable"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-21"
+    },
+    "technical_documentation_url": "https://qwenlm.github.io/Qwen-Agent/en/",
+    "paper_url": null,
+    "media_source_url": "https://github.com/QwenLM/Qwen-Agent",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-21"
   },
   {
     "id": "2026-12-deepseek-research-chat",
@@ -520,7 +1012,38 @@
     "verification_status": "link-checked",
     "featured": false,
     "collected_at": "2026-12-21",
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-21",
+    "showcase_type": "third_party_application",
+    "source_identity": "Developer",
+    "attribution_evidence": "developer-reported",
+    "availability_status": "live",
+    "reproducibility": "partially_documented",
+    "event_date": "2026-12-16",
+    "discovered_at": "2026-12-21",
+    "added_at": "2026-12-21",
+    "preview_type": "live_demo",
+    "media_types": [
+      "image",
+      "live_demo",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://opengraph.githubassets.com/1/exa-labs/exa-deepseek-chat",
+      "alt": "Exa & DeepSeek R1 Chat — work preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": "https://demo.exa.ai/deepseekchat",
+      "status": "live",
+      "checked_at": "2026-12-21"
+    },
+    "technical_documentation_url": null,
+    "paper_url": null,
+    "media_source_url": "https://opengraph.githubassets.com/1/exa-labs/exa-deepseek-chat",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-21"
   },
   {
     "id": "2026-12-glm-open-deep-research",
@@ -558,7 +1081,37 @@
     "verification_status": "link-checked",
     "featured": false,
     "collected_at": "2026-12-21",
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-21",
+    "showcase_type": "third_party_application",
+    "source_identity": "Developer",
+    "attribution_evidence": "developer-reported",
+    "availability_status": "source_only",
+    "reproducibility": "partially_documented",
+    "event_date": "2025-08-07",
+    "discovered_at": "2026-12-21",
+    "added_at": "2026-12-21",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://github.com/user-attachments/assets/052f2ed3-c664-4a4f-8ec2-074349dcaa3f",
+      "alt": "Open Deep Research with GLM-4.5 — work preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-21"
+    },
+    "technical_documentation_url": "https://github.com/heishen6/GLM_OPEN_DEEP_RESEARCH",
+    "paper_url": null,
+    "media_source_url": "https://github.com/user-attachments/assets/052f2ed3-c664-4a4f-8ec2-074349dcaa3f",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-21"
   },
   {
     "id": "2026-12-kimi-code",
@@ -596,7 +1149,44 @@
     "verification_status": "link-checked",
     "featured": true,
     "collected_at": "2026-12-21",
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-21",
+    "showcase_type": "developer_tooling",
+    "source_identity": "Official",
+    "attribution_evidence": "official-confirmed",
+    "availability_status": "video_only",
+    "reproducibility": "partially_documented",
+    "event_date": "2026-12-21",
+    "discovered_at": "2026-12-21",
+    "added_at": "2026-12-21",
+    "preview_type": "video",
+    "media_types": [
+      "image",
+      "video",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://opengraph.githubassets.com/1/MoonshotAI/kimi-code",
+      "alt": "Kimi Code CLI — work preview"
+    },
+    "gallery": [],
+    "video": {
+      "type": "gif",
+      "url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/media/intro.gif",
+      "platform": "External",
+      "poster_url": "https://opengraph.githubassets.com/1/MoonshotAI/kimi-code",
+      "duration": null
+    },
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-21"
+    },
+    "technical_documentation_url": "https://moonshotai.github.io/kimi-code/en/",
+    "paper_url": null,
+    "media_source_url": "https://opengraph.githubassets.com/1/MoonshotAI/kimi-code",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-21"
   },
   {
     "id": "2026-12-hunyuanworld-voyager",
@@ -634,7 +1224,45 @@
     "verification_status": "link-checked",
     "featured": true,
     "collected_at": "2026-12-21",
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-21",
+    "showcase_type": "open_model_release",
+    "source_identity": "Official",
+    "attribution_evidence": "official-confirmed",
+    "availability_status": "live",
+    "reproducibility": "reproducible",
+    "event_date": "2026-12-21",
+    "discovered_at": "2026-12-21",
+    "added_at": "2026-12-21",
+    "preview_type": "live_demo",
+    "media_types": [
+      "image",
+      "video",
+      "live_demo",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/Tencent-Hunyuan/HunyuanWorld-Voyager/main/assets/teaser.png",
+      "alt": "HunyuanWorld-Voyager — work preview"
+    },
+    "gallery": [],
+    "video": {
+      "type": "video",
+      "url": "https://github.com/user-attachments/assets/2eb844c9-30ba-4770-8066-189c123affee",
+      "platform": "GitHub",
+      "poster_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/HunyuanWorld-Voyager/main/assets/teaser.png",
+      "duration": null
+    },
+    "demo": {
+      "url": "https://3d-models.hunyuan.tencent.com/world/",
+      "status": "live",
+      "checked_at": "2026-12-21"
+    },
+    "technical_documentation_url": "https://3d-models.hunyuan.tencent.com/voyager/voyager_en/assets/HYWorld_Voyager.pdf",
+    "paper_url": "https://3d-models.hunyuan.tencent.com/voyager/voyager_en/assets/HYWorld_Voyager.pdf",
+    "media_source_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/HunyuanWorld-Voyager/main/assets/teaser.png",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-21"
   },
   {
     "id": "2026-12-minimax-mini-agent",
@@ -672,6 +1300,43 @@
     "verification_status": "link-checked",
     "featured": false,
     "collected_at": "2026-12-21",
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-21",
+    "showcase_type": "developer_tooling",
+    "source_identity": "Official",
+    "attribution_evidence": "official-confirmed",
+    "availability_status": "video_only",
+    "reproducibility": "partially_documented",
+    "event_date": "2026-12-20",
+    "discovered_at": "2026-12-21",
+    "added_at": "2026-12-21",
+    "preview_type": "video",
+    "media_types": [
+      "image",
+      "video",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://opengraph.githubassets.com/1/MiniMax-AI/Mini-Agent",
+      "alt": "Mini Agent with MiniMax M2.5 — work preview"
+    },
+    "gallery": [],
+    "video": {
+      "type": "gif",
+      "url": "https://github.com/MiniMax-AI/Mini-Agent/raw/main/docs/assets/demo1-task-execution.gif",
+      "platform": "GitHub",
+      "poster_url": "https://opengraph.githubassets.com/1/MiniMax-AI/Mini-Agent",
+      "duration": null
+    },
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-21"
+    },
+    "technical_documentation_url": "https://github.com/MiniMax-AI/Mini-Agent",
+    "paper_url": null,
+    "media_source_url": "https://opengraph.githubassets.com/1/MiniMax-AI/Mini-Agent",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-21"
   }
 ]

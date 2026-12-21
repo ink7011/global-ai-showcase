@@ -24,7 +24,7 @@ The strongest workflow pattern this month is a chain: a foundation model plans o
 
 ## Cross-model Observations
 
-This issue is not a model comparison. GPT-6.3 Astra has more public December works in the collected sources, while Gemini Helium, Qwen, DeepSeek, GLM, Kimi, Hunyuan and MiniMax appear through smaller official or creator-reported workflows. That difference is a function of discoverable sources and publication timing, not a ranking. The approved watchlist families remain open for future months until a source-backed work meets the inclusion standard.
+This issue is not a model comparison. Fifteen vendors are in scope; eight currently have cases. GPT-6.3 Astra has more public works in the collected sources, while Gemini Helium, Qwen, DeepSeek, GLM, Kimi, Hunyuan and MiniMax appear through smaller official or creator-reported workflows. That difference is a function of discoverable sources and publication timing, not a ranking. The approved watchlist families remain open for future months until a source-backed work meets the inclusion standard.
 
 ## Open Questions
 

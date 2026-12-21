@@ -10,11 +10,12 @@ Global AI Showcase is SHUAMONE's editorial archive of what approved frontier fou
 
 ### [December 2026 — Demo First](showcases/2026-12/README.md)
 
-The first issue contains **19 traceable works** across interactive creation, 3D reconstruction, multimodal reasoning, coding and robotics. It intentionally prioritizes evidence over vendor balance: 12 entries are creator-reported and 7 are official showcases.
+The first issue contains **19 traceable works** across interactive creation, 3D reconstruction, multimodal reasoning, coding and robotics. The observation scope covers 15 approved vendors; 8 currently have qualifying showcase cases. The collection does not balance vendor counts by inventing or removing work. One archive record has no qualifying work preview and is labelled accordingly; it is preserved after visually available work.
 
 - [Open the showcase locally](#run-locally) · GitHub Pages URL: `https://ink7011.github.io/global-ai-showcase/` after the first successful deployment
 - [Read the monthly capability notes](showcases/2026-12/README.md)
 - [Open the normalized project data](data/projects.json)
+- [View the media manifest](data/media-assets.json) · [Media and evidence audit](showcases/2026-12/V2-AUDIT.md) · [Attribution report](data/attribution-evidence-report.json)
 
 ## Featured Demos
 
@@ -47,6 +48,8 @@ The site organizes work by capability rather than industry:
 ## Evidence Policy
 
 Every project has a source URL and an evidence level: `official-confirmed`, `creator-reported`, `independently-verified`, or `community-reported`. Evidence level describes the attribution trail, not project quality. A creator's claim is preserved as a creator's claim; it is not rewritten as an independent benchmark. Unknown fields are `null`, not guesses.
+
+V2 additionally separates `showcase_type`, `source_identity`, `attribution_evidence`, `availability_status`, `reproducibility`, `event_date`, `discovered_at` and `added_at`. These are separate research dimensions, not a single confidence score. Preview-unavailable records remain in the archive without substitute imagery.
 
 ## Run Locally
 

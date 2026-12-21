@@ -14,13 +14,18 @@ const approvedVendors = [
   'DeepSeek', 'Alibaba', 'Z.ai', 'Moonshot AI', 'Tencent', 'MiniMax'
 ];
 const excludedTerms = ['ByteDance', 'Seedance', 'StepFun', 'Baidu', 'ERNIE', 'Xiaomi', 'MiMo'];
-const allowedEvidence = ['official-confirmed', 'creator-reported', 'independently-verified', 'community-reported'];
+const allowedEvidence = ['official-confirmed', 'creator-reported', 'developer-reported', 'third-party-reported', 'independently-verified', 'community-reported', 'unverified'];
 const allowedCategories = ['coding-engineering', 'agentic-execution', '3d-physical-world', 'multimodal-reasoning', 'interactive-creation', 'scientific-technical'];
+const allowedShowcaseTypes = ['model_created_work', 'third_party_application', 'official_capability_demo', 'developer_tooling', 'open_model_release'];
+const allowedPreviewTypes = ['image', 'video', 'live_demo', 'project_preview', 'unavailable'];
+const allowedAvailability = ['live', 'archived', 'video_only', 'source_only', 'unavailable'];
+const allowedReproducibility = ['reproducible', 'partially_documented', 'not_reproducible', 'unknown'];
 const requiredProjectFields = ['id', 'title', 'month', 'date', 'vendor_id', 'vendor', 'model_id', 'model', 'source_type', 'country', 'category', 'capabilities', 'description', 'model_contribution', 'toolchain', 'source_url', 'evidence_level', 'verification_status', 'featured', 'collected_at', 'verified_at'];
 
 const vendors = await readJson('data/vendors.json');
 const models = await readJson('data/models.json');
 const projects = await readJson('data/projects.json');
+const mediaAssets = await readJson('data/media-assets.json');
 const months = await readJson('data/months.json');
 const december = await readJson('showcases/2026-12/index.json');
 
@@ -43,6 +48,8 @@ for (const model of models) {
 }
 
 const projectIds = new Set();
+const mediaIds = new Set(mediaAssets.map((asset) => asset.id));
+if (!unique(mediaAssets.map((asset) => asset.id))) fail('Media manifest IDs are not unique');
 for (const project of projects) {
   for (const field of requiredProjectFields) if (!(field in project)) fail(`Missing ${field}: ${project.id ?? 'unknown project'}`);
   if (projectIds.has(project.id)) fail(`Duplicate project ID: ${project.id}`);
@@ -57,8 +64,22 @@ for (const project of projects) {
   if (!allowedEvidence.includes(project.evidence_level)) fail(`Invalid evidence level: ${project.id}`);
   if (!['official', 'third-party'].includes(project.source_type)) fail(`Invalid source type: ${project.id}`);
   if (!isUrl(project.source_url)) fail(`Invalid source URL: ${project.id}`);
-  if (!isUrl(project.cover_url)) fail(`Every project needs a cover URL: ${project.id}`);
+  if (!allowedShowcaseTypes.includes(project.showcase_type)) fail(`Invalid showcase type: ${project.id}`);
+  if (!allowedPreviewTypes.includes(project.preview_type)) fail(`Invalid preview type: ${project.id}`);
+  if (!allowedAvailability.includes(project.availability_status)) fail(`Invalid availability status: ${project.id}`);
+  if (!allowedReproducibility.includes(project.reproducibility)) fail(`Invalid reproducibility: ${project.id}`);
+  if (!['Official', 'Creator', 'Developer', 'Researcher', 'Media', 'Community'].includes(project.source_identity)) fail(`Invalid source identity: ${project.id}`);
+  if (!['official-confirmed', 'creator-reported', 'developer-reported', 'third-party-reported', 'independently-verified', 'community-reported', 'unverified'].includes(project.attribution_evidence)) fail(`Invalid attribution evidence: ${project.id}`);
+  if (!mediaIds.has(project.id)) fail(`Missing media manifest record: ${project.id}`);
+  for (const dateField of ['event_date', 'discovered_at', 'added_at', 'media_verified_at']) if (!/^\d{4}-\d{2}-\d{2}$/.test(project[dateField])) fail(`Invalid ${dateField}: ${project.id}`);
+  if (project.preview_type === 'unavailable' && project.thumbnail?.url) fail(`Unavailable preview cannot have a thumbnail URL: ${project.id}`);
+  if (project.preview_type !== 'unavailable' && !isUrl(project.cover_url)) fail(`Visual preview needs a cover URL: ${project.id}`);
   for (const field of ['demo_url', 'guide_url', 'github_url', 'video_url']) if (project[field] !== null && !isUrl(project[field])) fail(`Invalid ${field}: ${project.id}`);
+}
+for (const asset of mediaAssets) {
+  const project = projects.find((candidate) => candidate.id === asset.id);
+  if (!project) fail(`Media manifest references unknown project: ${asset.id}`);
+  else if (asset.preview_type !== project.preview_type || asset.thumbnail?.url !== project.thumbnail?.url) fail(`Media manifest mismatch: ${asset.id}`);
 }
 
 const monthIds = new Set(months.map((month) => month.id));
@@ -78,6 +99,7 @@ if (failures.length) {
 } else {
   const demos = projects.filter((project) => project.demo_url).length;
   const github = projects.filter((project) => project.github_url).length;
-  console.log(`Validated ${vendors.length} vendors, ${models.length} model families and ${projects.length} projects.`);
-  console.log(`December 2026: ${demos} live demos, ${github} GitHub links.`);
+  const coverage = new Set(projects.map((project) => project.vendor_id)).size;
+  console.log(`Validated ${vendors.length} approved vendors, ${coverage} showcase vendors, ${models.length} model families and ${projects.length} projects.`);
+  console.log(`December 2026: ${demos} live demos, ${github} GitHub links, ${mediaAssets.length} media records.`);
 }

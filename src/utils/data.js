@@ -29,3 +29,27 @@ export const formatDate = (value) => new Intl.DateTimeFormat('en-US', {
 }).format(new Date(`${value}T12:00:00`));
 
 export const labelize = (value) => value?.split('-').map((part) => part[0]?.toUpperCase() + part.slice(1)).join(' ') ?? '';
+
+export const showcaseLabels = {
+  model_created_work: 'Model-created work',
+  third_party_application: 'Third-party application',
+  official_capability_demo: 'Official capability demo',
+  developer_tooling: 'Developer tooling',
+  open_model_release: 'Open model release'
+};
+
+export const mediaLabels = {
+  image: 'Image',
+  video: 'Video',
+  live_demo: 'Live demo',
+  project_preview: 'Project preview',
+  unavailable: 'Preview unavailable'
+};
+
+export const evidenceLabels = {
+  'official-confirmed': 'Official confirmed',
+  'creator-reported': 'Creator reported',
+  'developer-reported': 'Developer reported',
+  'third-party-reported': 'Third-party reported',
+  unverified: 'Unverified'
+};
