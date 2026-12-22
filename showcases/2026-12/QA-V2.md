@@ -7,7 +7,7 @@ Run date: 2026-12-21
 - `npm run test`: filter unit tests cover defaults, showcase type, media type, region, combined vendor/capability filtering, empty state and event-date sorting.
 - `npm run validate`: validates approved scope, project schema, media manifest correspondence, date fields and evidence dimensions.
 - `npm run build`: production output includes the V2 data, manifest, reports, month archive and local docs.
-- `npm run check-links`: checks all external links from vendor/model/project/media/report JSON. `WAIT UNVERIFIED` means this network could not repeat the request; it is not reported as a confirmed broken link.
+- `npm run check-links`: checked 102 external links and 2 local targets. 38 endpoints were network-unverified in the final run; none was confirmed broken. `WAIT UNVERIFIED` means this network could not repeat the request.
 
 ## Content Audit
 
@@ -20,6 +20,7 @@ Run date: 2026-12-21
 - GLM-4.5 Open Deep Research event date is 2025-08-07 based on the repository update; discovered/added date is 2026-12-21. Its archive month remains 2026-12.
 - Demo availability is represented as `live` only where a demo URL exists. A checked HTTP response does not prove a complete interactive user journey.
 - The DeepSeek/Exa URL redirected to a generic Exa page during V2 recheck; it was removed from Live Demo and retained as a source-only project.
+- The four remaining project-specific Live Demo URLs returned HTTP 200 in the latest HEAD recheck. This confirms endpoint reachability, not a completed interactive playthrough.
 
 ## Functional QA
 
@@ -30,3 +31,4 @@ Validated in the browser: landing page, mixed-aspect gallery, search, model/vend
 - Only one case currently has no preview asset; the other 18 use original-source thumbnails or media.
 - Browser preview screenshots are not attached by the CLI. Use the live page and detail buttons for review.
 - External creator assets can change, be removed, or have embed restrictions after this run.
+- Desktop, gallery, detail and mobile screenshots were captured during browser QA; they are visible in the review conversation and were not committed as repository assets.
