@@ -5,11 +5,16 @@ import process from 'node:process';
 const root = process.cwd();
 const files = ['data/vendors.json', 'data/models.json', 'data/projects.json', 'data/months.json', 'data/media-assets.json', 'data/attribution-evidence-report.json'];
 const urls = new Set();
+const demoUrls = new Set();
 const localFiles = new Set();
 const urlPattern = /^https?:\/\//i;
+const registrableDomain = (hostname) => hostname.split('.').slice(-2).join('.');
 const walk = (value, key = '') => {
   if (typeof value === 'string') {
-    if (urlPattern.test(value)) urls.add(value);
+    if (urlPattern.test(value)) {
+      urls.add(value);
+      if (key === 'demo_url') demoUrls.add(value);
+    }
     else if (['notes_url', 'index_url'].includes(key) && value) localFiles.add(value);
   } else if (Array.isArray(value)) value.forEach((item) => walk(item, key));
   else if (value && typeof value === 'object') Object.entries(value).forEach(([childKey, childValue]) => walk(childValue, childKey));
@@ -42,7 +47,19 @@ for (let index = 0; index < entries.length; index += 6) {
   results.push(...await Promise.all(batch.map(async (url) => {
     try {
       const response = await request(url);
-      return { url, status: response.status, ok: response.ok || [401, 403, 429].includes(response.status) };
+      const requested = new URL(url);
+      const finalUrl = new URL(response.url || url);
+      const redirectedToGenericRoot = demoUrls.has(url)
+        && registrableDomain(finalUrl.hostname) === registrableDomain(requested.hostname)
+        && requested.pathname !== '/'
+        && finalUrl.pathname === '/';
+      return {
+        url,
+        finalUrl: response.url,
+        status: response.status,
+        ok: (response.ok || [401, 403, 429].includes(response.status)) && !redirectedToGenericRoot,
+        error: redirectedToGenericRoot ? 'demo URL redirected to generic site root' : undefined
+      };
     } catch (error) {
       return { url, status: 'UNVERIFIED', ok: true, unverified: true, error: error.message };
     }
@@ -51,7 +68,7 @@ for (let index = 0; index < entries.length; index += 6) {
 
 const failed = results.filter((result) => !result.ok);
 const unverified = results.filter((result) => result.unverified);
-results.forEach((result) => console.log(`${result.unverified ? 'WAIT' : result.ok ? 'OK  ' : 'FAIL'} ${String(result.status).padEnd(3)} ${result.url}${result.error ? ` — ${result.error}` : ''}`));
+results.forEach((result) => console.log(`${result.unverified ? 'WAIT' : result.ok ? 'OK  ' : 'FAIL'} ${String(result.status).padEnd(3)} ${result.url}${result.finalUrl && result.finalUrl !== result.url ? ` → ${result.finalUrl}` : ''}${result.error ? ` — ${result.error}` : ''}`));
 if (failed.length) {
   console.error(`\n${failed.length} link(s) need attention.`);
   process.exitCode = 1;

@@ -19,6 +19,7 @@ Run date: 2026-12-21
 - Qwen-Agent has no qualifying work preview. It remains searchable and its card says `Preview unavailable` rather than displaying an unrelated brand image.
 - GLM-4.5 Open Deep Research event date is 2025-08-07 based on the repository update; discovered/added date is 2026-12-21. Its archive month remains 2026-12.
 - Demo availability is represented as `live` only where a demo URL exists. A checked HTTP response does not prove a complete interactive user journey.
+- The DeepSeek/Exa URL redirected to a generic Exa page during V2 recheck; it was removed from Live Demo and retained as a source-only project.
 
 ## Functional QA
 

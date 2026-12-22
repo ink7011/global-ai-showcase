@@ -1003,7 +1003,7 @@
       "Fireworks AI"
     ],
     "cover_url": "https://opengraph.githubassets.com/1/exa-labs/exa-deepseek-chat",
-    "demo_url": "https://demo.exa.ai/deepseekchat",
+    "demo_url": null,
     "guide_url": null,
     "github_url": "https://github.com/exa-labs/exa-deepseek-chat",
     "video_url": null,
@@ -1016,15 +1016,14 @@
     "showcase_type": "third_party_application",
     "source_identity": "Developer",
     "attribution_evidence": "developer-reported",
-    "availability_status": "live",
+    "availability_status": "source_only",
     "reproducibility": "partially_documented",
     "event_date": "2026-12-16",
     "discovered_at": "2026-12-21",
     "added_at": "2026-12-21",
-    "preview_type": "live_demo",
+    "preview_type": "project_preview",
     "media_types": [
       "image",
-      "live_demo",
       "project_preview"
     ],
     "thumbnail": {
@@ -1035,8 +1034,8 @@
     "gallery": [],
     "video": null,
     "demo": {
-      "url": "https://demo.exa.ai/deepseekchat",
-      "status": "live",
+      "url": null,
+      "status": "not_available",
       "checked_at": "2026-12-21"
     },
     "technical_documentation_url": null,

@@ -410,10 +410,9 @@
   {
     "id": "2026-12-deepseek-research-chat",
     "title": "Exa & DeepSeek R1 Chat",
-    "preview_type": "live_demo",
+    "preview_type": "project_preview",
     "media_types": [
       "image",
-      "live_demo",
       "project_preview"
     ],
     "thumbnail": {
@@ -424,8 +423,8 @@
     "gallery": [],
     "video": null,
     "demo": {
-      "url": "https://demo.exa.ai/deepseekchat",
-      "status": "live",
+      "url": null,
+      "status": "not_available",
       "checked_at": "2026-12-21"
     },
     "media_source_url": "https://opengraph.githubassets.com/1/exa-labs/exa-deepseek-chat",

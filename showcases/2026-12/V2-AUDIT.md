@@ -9,8 +9,8 @@ Generated: 2026-12-21
 - Case count: 19
 - Cases with image thumbnails: 18
 - Video previews: 10
-- Live demo previews: 5
-- Project previews: 3
+- Live demo previews: 4
+- Project previews: 4
 - Preview unavailable: 1
 
 ## Vendor Coverage
@@ -51,7 +51,7 @@ Generated: 2026-12-21
 | HELIOS STATION | third_party_application | live_demo | creator-reported | live | partially_documented |
 | Robotics & Hardware Engineering with Gemini Helium | official_capability_demo | video | official-confirmed | video_only | partially_documented |
 | Qwen-Agent: tools, planning and memory | developer_tooling | unavailable | official-confirmed | source_only | partially_documented |
-| Exa & DeepSeek R1 Chat | third_party_application | live_demo | developer-reported | live | partially_documented |
+| Exa & DeepSeek R1 Chat | third_party_application | project_preview | developer-reported | source_only | partially_documented |
 | Open Deep Research with GLM-4.5 | third_party_application | project_preview | developer-reported | source_only | partially_documented |
 | Kimi Code CLI | developer_tooling | video | official-confirmed | video_only | partially_documented |
 | HunyuanWorld-Voyager | open_model_release | live_demo | official-confirmed | live | reproducible |
@@ -268,9 +268,9 @@ Generated: 2026-12-21
 - Discovered: 2026-12-21
 - Added: 2026-12-21
 - Showcase type: third_party_application
-- Preview type: live_demo
+- Preview type: project_preview
 - Attribution: developer-reported
-- Availability: live
+- Availability: source_only
 - Reproducibility: partially_documented
 - Original source: https://github.com/exa-labs/exa-deepseek-chat
 - Media source: https://opengraph.githubassets.com/1/exa-labs/exa-deepseek-chat
