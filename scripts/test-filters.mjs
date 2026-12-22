@@ -4,6 +4,7 @@ import { readFile } from 'node:fs/promises';
 
 const vendors = JSON.parse(await readFile('data/vendors.json', 'utf8'));
 const projects = JSON.parse(await readFile('data/projects.json', 'utf8'));
+const editions = JSON.parse(await readFile('data/model-editions.json', 'utf8'));
 
 const vendorMap = new Map(vendors.map((vendor) => [vendor.id, vendor]));
 const records = projects.map((project) => ({ ...project, vendorRecord: vendorMap.get(project.vendor_id) }));
@@ -21,4 +22,7 @@ assert.equal(sortProjects(records, { ...base, sort: 'oldest' })[0].event_date, '
 assert.notEqual(sortProjects(records, base)[0].preview_type, 'unavailable', 'preview-unavailable records stay after visual records in the default gallery');
 const editionRecords = projects.slice(0, 2).map((project, index) => ({ ...records[0], id: `edition-${index}`, edition_rank: index === 0 ? 2 : 1, preview_type: 'video' }));
 assert.equal(sortProjects(editionRecords, base)[0].edition_rank, 1, 'model edition defaults to source rank order');
+assert.equal(editions[0].cases.length, 10, 'lead model edition is exactly a Top 10');
+assert.ok(editions[0].cases.every((item, index) => item.edition_rank === index + 1 && item.source_url && item.cover_url), 'edition rank, source and cover are present');
+assert.equal(filterProjects(editionRecords, { ...base, model: 'gemini-helium' }).length, 0, 'archive model filter remains effective when explicitly used on edition records');
 console.log('Filter tests passed: defaults, month, showcase type, media type, region, combined filters, empty state and date sort.');

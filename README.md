@@ -14,7 +14,7 @@
 
 ## Model Edition: GPT-6.3 Astra Top 10
 
-The default gallery is now a focused **Top 10 model-version edition** for GPT-6.3 Astra, built from original posts, covers, videos, recipes and source trails. It is ranked by public engagement order in the source index — **not** by model capability or quality. The complete 19-case month remains available through the site's **Research Archive** view.
+The homepage is a cross-model product, not a single-model site. Its current lead edition is a focused **GPT-6.3 Astra Top 10**, built from original posts, covers, videos, recipes and source trails. It is ordered by public engagement in the source snapshot — **not** by capability or quality. The complete 19-case month remains in **Research Archive**. Other approved models remain visible as an explicit research watchlist until ten qualifying works can be sourced; no model is implied to have an edition before that.
 
 - [Read the GPT-6.3 Astra Top 10 methodology](showcases/2026-12/gpt-6-3-astra-top10.md)
 - [Open the edition data](data/model-editions.json)
@@ -25,7 +25,7 @@ Global AI Showcase is SHUAMONE's editorial archive of what approved frontier fou
 
 ### [December 2026 — Demo First](showcases/2026-12/README.md)
 
-The first issue contains **19 traceable works** across interactive creation, 3D reconstruction, multimodal reasoning, coding and robotics. The observation scope covers 15 approved vendors; 8 currently have qualifying showcase cases. The collection does not balance vendor counts by inventing or removing work. One archive record has no qualifying work preview and is labelled accordingly; it is preserved after visually available work.
+The first issue retains **19 traceable research cases** across interactive creation, 3D reconstruction, multimodal reasoning, coding and robotics. The homepage curates ten GPT-6.3 Astra works as its current lead edition; other approved models remain visible through the Research Archive and watchlist until enough source-backed works exist for their own edition.
 
 ![Global AI Showcase V2 architecture](docs/architecture.svg)
 

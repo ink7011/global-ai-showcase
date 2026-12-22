@@ -4,12 +4,13 @@ const json = (url) => fetch(url).then((response) => {
 });
 
 export const loadData = async () => {
-  const [projects, models, vendors, months, editions] = await Promise.all([
+  const [projects, models, vendors, months, editions, pendingVendors] = await Promise.all([
     json('./data/projects.json'),
     json('./data/models.json'),
     json('./data/vendors.json'),
     json('./data/months.json'),
-    json('./data/model-editions.json')
+    json('./data/model-editions.json'),
+    json('./data/pending-vendors.json')
   ]);
   const modelMap = new Map(models.map((model) => [model.id, model]));
   const vendorMap = new Map(vendors.map((vendor) => [vendor.id, vendor]));
@@ -22,7 +23,8 @@ export const loadData = async () => {
     models,
     vendors,
     months,
-    editions
+    editions,
+    pendingVendors
   };
 };
 

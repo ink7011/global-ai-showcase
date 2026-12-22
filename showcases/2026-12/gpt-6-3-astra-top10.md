@@ -22,6 +22,7 @@ Every selected case has:
 - Recipe, Demo or source link when available.
 - Public engagement numbers with the source snapshot time.
 - Explicit distinction between official communication and creator-reported work.
+- If a video URL is unavailable, the edition retains the original post and cover and explicitly avoids promising playback.
 
 ## Top 10
 
@@ -37,6 +38,8 @@ Every selected case has:
 | 8 | OpenAI Devs launch video for GPT-6.3 Astra | Official capability demo | Video | Official-confirmed |
 | 9 | 6.3 Astra recreates the Sutro Baths in Blender | Third-party application | Video | Creator-reported |
 | 10 | A glass dark mode toggle | Third-party application | Video | Creator-reported |
+
+Other approved model families do not yet have ten eligible works in this edition feed. Current month examples for other models remain in the Research Archive; they are not silently mixed into the Astra Top 10.
 
 ## Evidence boundary
 

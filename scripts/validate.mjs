@@ -27,6 +27,7 @@ const models = await readJson('data/models.json');
 const projects = await readJson('data/projects.json');
 const mediaAssets = await readJson('data/media-assets.json');
 const editions = await readJson('data/model-editions.json');
+const pendingVendors = await readJson('data/pending-vendors.json');
 const months = await readJson('data/months.json');
 const december = await readJson('showcases/2026-12/index.json');
 
@@ -34,6 +35,8 @@ if (vendors.length !== approvedVendors.length) fail(`Expected ${approvedVendors.
 if (!unique(vendors.map((vendor) => vendor.id))) fail('Vendor IDs are not unique');
 if (!unique(vendors.map((vendor) => vendor.name))) fail('Vendor names are not unique');
 for (const name of approvedVendors) if (!vendors.some((vendor) => vendor.name === name)) fail(`Missing approved vendor: ${name}`);
+for (const pendingVendor of pendingVendors.vendors) if (!vendors.some((vendor) => vendor.id === pendingVendor.vendor_id)) fail(`Pending vendor is outside approved scope: ${pendingVendor.vendor_id}`);
+if (pendingVendors.vendors.length + new Set(projects.map((project) => project.vendor_id)).size !== vendors.length) fail('Vendor coverage does not equal showcased plus pending vendor coverage');
 for (const vendor of vendors) {
   if (!isUrl(vendor.official_url)) fail(`Invalid vendor URL: ${vendor.id}`);
   if (!['International', 'China'].includes(vendor.region)) fail(`Invalid vendor region: ${vendor.id}`);
@@ -53,9 +56,17 @@ const mediaIds = new Set(mediaAssets.map((asset) => asset.id));
 if (!Array.isArray(editions) || editions.length === 0) fail('Model edition data is empty');
 for (const edition of editions) {
   if (!edition.id || !edition.model_id || !Array.isArray(edition.cases)) fail(`Invalid model edition: ${edition.id ?? 'unknown'}`);
+  if (!models.some((model) => model.id === edition.model_id && model.vendor_id === 'openai')) fail(`Edition model is not registered under the expected vendor: ${edition.id}`);
   if (edition.cases.length !== edition.case_count) fail(`Edition case count mismatch: ${edition.id}`);
+  if (edition.cases.length !== 10) fail(`Only Top 10 editions are currently publishable: ${edition.id}`);
   if (!unique(edition.cases.map((item) => item.edition_rank))) fail(`Edition ranks are not unique: ${edition.id}`);
-  if (edition.cases.some((item) => !item.source_url || !item.cover_url || !item.video_url)) fail(`Edition case missing primary media/source: ${edition.id}`);
+  if (!unique(edition.cases.map((item) => item.id))) fail(`Edition case IDs are not unique: ${edition.id}`);
+  if (edition.cases.some((item, index) => item.edition_rank !== index + 1)) fail(`Edition ranks must be contiguous from 1 to 10: ${edition.id}`);
+  if (edition.cases.some((item) => !item.source_url || !item.cover_url || !item.author || !item.model_contribution)) fail(`Edition case missing primary media/source/attribution: ${edition.id}`);
+  for (const editionCase of edition.cases) {
+    if (!/^https:\/\/x\.com\//.test(editionCase.source_url)) fail(`Edition case must link the original X post: ${editionCase.id}`);
+    if (editionCase.availability_status === 'live' && !editionCase.demo_url) fail(`Live edition case is missing a demo: ${editionCase.id}`);
+  }
 }
 if (!unique(mediaAssets.map((asset) => asset.id))) fail('Media manifest IDs are not unique');
 for (const project of projects) {
@@ -96,6 +107,11 @@ if (december.month !== '2026-12') fail('December index has the wrong month');
 if (!unique(december.project_ids)) fail('December project IDs are not unique');
 for (const id of december.project_ids) if (!projectIds.has(id)) fail(`December index references unknown project: ${id}`);
 if (december.project_ids.length !== projects.filter((project) => project.month === '2026-12').length) fail('December index does not match project data');
+for (const edition of editions) {
+  for (const editionCase of edition.cases) {
+    if (projects.some((project) => project.id === editionCase.id) && edition.id === 'gpt-6-3-astra-top10') fail(`Edition case must not replace a monthly archive record: ${editionCase.id}`);
+  }
+}
 
 const allText = JSON.stringify({ vendors, models, projects, months, december });
 for (const term of excludedTerms) if (allText.toLowerCase().includes(term.toLowerCase())) fail(`Excluded term found in project data: ${term}`);
