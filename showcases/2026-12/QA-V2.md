@@ -35,3 +35,5 @@ Validated in the browser: landing page, mixed-aspect gallery, search, model/vend
 - Desktop, gallery, detail and mobile screenshots were captured during browser QA; they are visible in the review conversation and were not committed as repository assets.
 - Model Edition QA: the deployed default view renders 10 GPT-6.3 Astra cards in source rank order; the Research Archive switch restores all 19 monthly cases.
 - Edition provenance: Top 10 case fields are derived from the public `Awesome GPT-6.3 Astra` JSONL snapshot dated 2026-12-14; engagement counters are source-reported and are not capability measurements.
+- Cross-model positioning QA: the live hero uses “Real work. Across models.”; the lead edition is explicitly scoped to GPT-6.3 Astra, the Research Archive switch retains 19 cases, and seven approved vendors appear as watchlist-only where evidence is not sufficient.
+- Edition filter QA: edition view omits cross-model model/vendor dropdowns that would incorrectly empty a fixed-version Top 10. Research Archive retains those filters.

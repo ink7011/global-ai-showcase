@@ -2,7 +2,7 @@
 
 **What stood out this month?**
 
-The first issue is intentionally compact. It records 19 public works with a traceable source trail: 12 creator-reported builds and 7 official showcases. A monthly archive records what was collected and verified in the month; a project's original date can be earlier, as with the GLM-4.5 research-agent entry. It does not try to make every approved vendor appear in the first month, and it does not treat a single demo as proof of a general model capability.
+This research archive retains 19 public works with a traceable source trail: 12 creator-reported builds and 7 official showcases. The homepage's lead surface is the separate GPT-6.3 Astra Top 10 model edition. A monthly archive records what was collected and verified in the month; a project's original date can be earlier, as with the GLM-4.5 research-agent entry. It does not try to make every approved vendor appear in the first month, and it does not treat a single demo as proof of a general model capability.
 
 ## What Stood Out This Month?
 
