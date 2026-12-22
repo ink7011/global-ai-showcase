@@ -1,0 +1,15 @@
+{
+  "updated_at": "2026-12-22",
+  "approved_vendor_count": 15,
+  "showcase_vendor_count": 8,
+  "pending_vendor_count": 7,
+  "vendors": [
+    {"vendor_id":"anthropic","vendor":"Anthropic","region":"International","status":"watchlist","reason":"Approved scope; no December 2026 case currently meets the source-backed Showcase threshold in this archive."},
+    {"vendor_id":"xai","vendor":"xAI","region":"International","status":"watchlist","reason":"Approved scope; no qualifying December work currently collected."},
+    {"vendor_id":"meta","vendor":"Meta","region":"International","status":"watchlist","reason":"Approved scope; Llama ecosystem sources require a foundation-model-specific work attribution before inclusion."},
+    {"vendor_id":"mistral-ai","vendor":"Mistral AI","region":"International","status":"watchlist","reason":"Approved scope; no qualifying December work currently collected."},
+    {"vendor_id":"amazon","vendor":"Amazon","region":"International","status":"watchlist","reason":"Approved scope; Nova work needs an inspectable source trail and concrete artifact."},
+    {"vendor_id":"nvidia","vendor":"NVIDIA","region":"International","status":"watchlist","reason":"Approved scope; Nemotron work needs a concrete, runnable artifact with model attribution."},
+    {"vendor_id":"cohere","vendor":"Cohere","region":"International","status":"watchlist","reason":"Approved scope; Command work needs a concrete, source-backed artifact. Official pages were network-unverified in the last link run."}
+  ]
+}

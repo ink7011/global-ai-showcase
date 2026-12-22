@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+  <title id="title">Global AI Showcase architecture</title>
+  <desc id="desc">A static GitHub Pages site loads JSON data into a visual gallery, filters, and evidence detail panel.</desc>
+  <rect width="1200" height="430" fill="#faf9f6"/>
+  <style>
+    .box{fill:#fff;stroke:#171717;stroke-width:2}.soft{fill:#f1eee8;stroke:#d8d3ca;stroke-width:2}.label{font:600 16px Arial,sans-serif;fill:#171717}.small{font:12px Arial,sans-serif;fill:#77736f}.line{stroke:#fe566f;stroke-width:3;fill:none;marker-end:url(#arrow)}.eyebrow{font:700 12px Arial,sans-serif;letter-spacing:2px;fill:#fe566f}
+  </style>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#fe566f"/></marker></defs>
+  <text x="54" y="54" class="eyebrow">GLOBAL AI SHOWCASE / V2 ARCHITECTURE</text>
+  <text x="54" y="88" class="label" font-size="28">Visual-first, evidence-driven, JSON-powered</text>
+  <rect x="54" y="140" width="180" height="82" rx="10" class="box"/><text x="78" y="174" class="label">GitHub Pages</text><text x="78" y="198" class="small">static deployment</text>
+  <rect x="300" y="140" width="180" height="82" rx="10" class="box"/><text x="339" y="174" class="label">Vite app</text><text x="339" y="198" class="small">vanilla JS + CSS</text>
+  <rect x="546" y="112" width="236" height="138" rx="10" class="soft"/><text x="590" y="148" class="label">JSON data layer</text><text x="580" y="176" class="small">projects · vendors · models</text><text x="580" y="198" class="small">months · media manifest</text><text x="580" y="220" class="small">attribution report</text>
+  <rect x="850" y="100" width="288" height="162" rx="10" class="box"/><text x="900" y="138" class="label">Visitor experience</text><text x="894" y="170" class="small">visual gallery + media cards</text><text x="894" y="192" class="small">search + 10 filter dimensions</text><text x="894" y="214" class="small">case detail + evidence trail</text><text x="894" y="236" class="small">monthly archive navigation</text>
+  <path d="M234 181 H300" class="line"/><path d="M480 181 H546" class="line"/><path d="M782 181 H850" class="line"/>
+  <rect x="300" y="316" width="180" height="62" rx="10" class="soft"/><text x="331" y="343" class="label">QA scripts</text><text x="326" y="363" class="small">test · validate · links</text>
+  <rect x="546" y="316" width="236" height="62" rx="10" class="soft"/><text x="582" y="343" class="label">Weekly workflow</text><text x="579" y="363" class="small">Monday audit + build</text>
+  <path d="M390 222 V316" class="line"/><path d="M664 316 V250" class="line"/>
+  <text x="850" y="350" class="eyebrow">EVIDENCE ALWAYS</text><text x="850" y="378" class="small">Real work · real models · real sources</text>
+</svg>

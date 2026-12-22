@@ -4,6 +4,14 @@
 
 > **Demo First · Evidence First · Global by Design**
 
+<div align="center">
+
+## [↗ 在线网站 — 看见 AI 能创造什么](https://ink7011.github.io/global-ai-showcase/)
+
+[GitHub 项目仓库](https://github.com/ink7011/global-ai-showcase) · [架构审计](reports/architecture-audit-2026-12-22.md) · [媒体清单](data/media-assets.json)
+
+</div>
+
 Global AI Showcase 是 SHUAMONE 维护的基础模型作品索引。我们记录模型实际参与构建的作品、可运行 Demo、源码、制作过程和原始来源，而不是模型新闻、产品目录或排行榜。
 
 ## 最新月度 Showcase
@@ -11,6 +19,8 @@ Global AI Showcase 是 SHUAMONE 维护的基础模型作品索引。我们记录
 ### [2026 年 12 月 — Demo First](showcases/2026-12/README.zh-CN.md)
 
 首期收录 **19 个有来源链路的作品**，覆盖互动创作、3D 重建、多模态推理、编码和机器人工作流。观察范围为 15 家批准厂商，目前 8 家已有符合标准的 Showcase 案例；不会为了视觉平衡而虚构或删除作品。
+
+![Global AI Showcase V2 架构示意图](docs/architecture.svg)
 
 - [在线 Showcase 网站](https://ink7011.github.io/global-ai-showcase/) · [GitHub 项目仓库](https://github.com/ink7011/global-ai-showcase)
 - [阅读月度能力观察](showcases/2026-12/README.zh-CN.md)
@@ -35,6 +45,8 @@ Global AI Showcase 是 SHUAMONE 维护的基础模型作品索引。我们记录
 
 厂商进入观察范围不代表每个版本或每个月都必须有案例。没有可靠作品时，宁可保持 watchlist，也不补写未经证实的内容。
 
+查看[待收录厂商清单](data/pending-vendors.json)和[架构审计](reports/architecture-audit-2026-12-22.md)，了解数据来源、信息架构和当前 7 家待收录厂商。
+
 ## 证据规范
 
 每个案例都必须有来源 URL 和证据等级：`official-confirmed`、`creator-reported`、`independently-verified` 或 `community-reported`。证据等级描述来源和模型归因的可信度，不是作品质量排名。作者自述不会被改写成独立评测；未知字段使用 `null`，不猜测。
@@ -50,6 +62,8 @@ npm run check-links
 ```
 
 网站使用 Vite、原生 JavaScript、CSS 和 JSON。月度内容在 `showcases/YYYY-MM/` 下独立维护；GitHub Pages 部署配置位于 `.github/workflows/deploy.yml`。
+
+`Weekly Showcase Refresh` 每周一自动执行数据校验、外链检查和生产构建；不会自动虚构案例，新内容仍需人工审核。
 
 ## 如何贡献
 

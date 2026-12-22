@@ -4,6 +4,14 @@
 
 > **Demo First. Evidence First. Global by Design.**
 
+<div align="center">
+
+## [↗ LIVE WEBSITE — SEE WHAT AI CAN CREATE](https://ink7011.github.io/global-ai-showcase/)
+
+[GitHub Repository](https://github.com/ink7011/global-ai-showcase) · [Architecture Audit](reports/architecture-audit-2026-12-22.md) · [Media Manifest](data/media-assets.json)
+
+</div>
+
 Global AI Showcase is SHUAMONE's editorial archive of what approved frontier foundation models actually build. It is not a model leaderboard, product directory, or news feed. Each entry is a work with a source trail, a concrete model attribution, and the strongest available path to a live demo, video, or code.
 
 ## Latest Monthly Showcase
@@ -11,6 +19,8 @@ Global AI Showcase is SHUAMONE's editorial archive of what approved frontier fou
 ### [December 2026 — Demo First](showcases/2026-12/README.md)
 
 The first issue contains **19 traceable works** across interactive creation, 3D reconstruction, multimodal reasoning, coding and robotics. The observation scope covers 15 approved vendors; 8 currently have qualifying showcase cases. The collection does not balance vendor counts by inventing or removing work. One archive record has no qualifying work preview and is labelled accordingly; it is preserved after visually available work.
+
+![Global AI Showcase V2 architecture](docs/architecture.svg)
 
 - [Live Website](https://ink7011.github.io/global-ai-showcase/) · [GitHub Repository](https://github.com/ink7011/global-ai-showcase)
 - [Read the monthly capability notes](showcases/2026-12/README.md)
@@ -34,6 +44,8 @@ Live availability can change. The repository records the verification date and d
 
 The observation scope contains 15 approved foundation-model vendors across international and China regions. See the full [vendor database](data/vendors.json) and [model database](data/models.json). Vendor inclusion does not imply that every release or month will have a case.
 
+See the [pending vendor register](data/pending-vendors.json) for the seven approved vendors currently on watchlist without a qualifying case. The [architecture audit](reports/architecture-audit-2026-12-22.md) explains the data sources, pipeline and information architecture.
+
 ## Explore by Capability
 
 The site organizes work by capability rather than industry:
@@ -44,6 +56,8 @@ The site organizes work by capability rather than industry:
 - Multimodal Reasoning
 - Interactive Creation
 - Scientific & Technical
+
+The site also has two complementary views: a monthly Showcase for newly collected work, and a Model Capability Archive for historical exploration by vendor, model and capability.
 
 ## Evidence Policy
 
@@ -62,6 +76,8 @@ npm run check-links
 ```
 
 The site is a Vite + vanilla JavaScript application. Content lives in JSON, and each month has its own archive index and capability report. GitHub Pages deployment is configured in `.github/workflows/deploy.yml`.
+
+`Weekly Showcase Refresh` runs every Monday to validate data, check links and build the site. It never fabricates cases; new content still requires human review.
 
 ## How to Contribute
 

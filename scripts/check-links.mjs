@@ -3,21 +3,21 @@ import path from 'node:path';
 import process from 'node:process';
 
 const root = process.cwd();
-const files = ['data/vendors.json', 'data/models.json', 'data/projects.json', 'data/months.json', 'data/media-assets.json', 'data/attribution-evidence-report.json'];
+const files = ['data/vendors.json', 'data/models.json', 'data/projects.json', 'data/months.json', 'data/media-assets.json', 'data/attribution-evidence-report.json', 'data/pending-vendors.json'];
 const urls = new Set();
 const demoUrls = new Set();
 const localFiles = new Set();
 const urlPattern = /^https?:\/\//i;
 const registrableDomain = (hostname) => hostname.split('.').slice(-2).join('.');
-const walk = (value, key = '') => {
+const walk = (value, key = '', parentKey = '') => {
   if (typeof value === 'string') {
     if (urlPattern.test(value)) {
       urls.add(value);
-      if (key === 'demo_url') demoUrls.add(value);
+      if (key === 'demo_url' || (key === 'url' && parentKey === 'demo')) demoUrls.add(value);
     }
     else if (['notes_url', 'index_url'].includes(key) && value) localFiles.add(value);
-  } else if (Array.isArray(value)) value.forEach((item) => walk(item, key));
-  else if (value && typeof value === 'object') Object.entries(value).forEach(([childKey, childValue]) => walk(childValue, childKey));
+  } else if (Array.isArray(value)) value.forEach((item) => walk(item, key, parentKey));
+  else if (value && typeof value === 'object') Object.entries(value).forEach(([childKey, childValue]) => walk(childValue, childKey, key));
 };
 for (const file of files) walk(JSON.parse(await readFile(path.join(root, file), 'utf8')));
 for (const file of localFiles) {
