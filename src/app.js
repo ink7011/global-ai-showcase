@@ -7,9 +7,10 @@ import { MonthNavigation } from './components/MonthNavigation.js';
 import { ModelFilter } from './components/ModelFilter.js';
 import { VendorFilter } from './components/VendorFilter.js';
 import { CapabilityFilter } from './components/CapabilityFilter.js';
+import { editionToProject } from './utils/edition.js';
 
 const app = document.querySelector('#app');
-const state = { data: null, filters: emptyFilters(), selectedProject: null };
+const state = { data: null, filters: emptyFilters(), selectedProject: null, view: 'edition' };
 
 const stats = (projects, vendors) => ({
   projects: projects.length,
@@ -19,6 +20,7 @@ const stats = (projects, vendors) => ({
 });
 
 const currentMonth = () => state.data.months.find((month) => month.id === state.filters.month) ?? state.data.months[0];
+const currentEdition = () => state.data.editions[0];
 const locationOptions = () => [...new Set([
   ...state.data.vendors.map((vendor) => vendor.region),
   ...state.data.projects.flatMap((project) => project.country.split(' / '))
@@ -57,6 +59,21 @@ const archiveIntro = (month, visibleProjects, totalProjects) => `
   </div>
 `;
 
+const editionIntro = (edition, visibleProjects) => `
+  <div class="edition-intro wrap" id="gallery">
+    <div><p class="eyebrow">MODEL EDITION / ${edition.model.toUpperCase()}</p><h2>Top 10<br><em>public works.</em></h2></div>
+    <div class="edition-intro-copy"><p>${edition.description}</p><p class="edition-source">Ranked by public engagement in <a href="${edition.source_url}" target="_blank" rel="noreferrer">${edition.source_label}</a>. This is a discovery order, not a capability ranking.</p><p class="gallery-count">${visibleProjects.length} of ${edition.case_count} edition works visible</p></div>
+  </div>
+`;
+
+const viewSwitch = (edition) => `
+  <div class="view-switch wrap" aria-label="Archive views">
+    <span class="section-label">View</span>
+    <button class="view-tab ${state.view === 'edition' ? 'active' : ''}" data-action="edition">${edition.label}</button>
+    <button class="view-tab ${state.view === 'archive' ? 'active' : ''}" data-action="archive">Research Archive · 19 cases</button>
+  </div>
+`;
+
 const coverage = (statsData) => `
   <section class="coverage-strip wrap" aria-label="Archive coverage">
     <div><span>VENDOR COVERAGE</span><strong>${statsData.vendors}</strong><small>approved vendors watched</small></div>
@@ -83,12 +100,15 @@ const footer = () => `<footer class="site-footer wrap"><span>SHUAMONE / GLOBAL A
 const render = () => {
   if (!state.data) { app.innerHTML = '<div class="loading wrap"><span class="dot"></span>Loading the archive…</div>'; return; }
   const month = currentMonth();
+  const edition = currentEdition();
   const monthProjects = state.data.projects.filter((project) => project.month === month.id);
-  const visibleProjects = sortProjects(filterProjects(monthProjects, state.filters), state.filters);
-  const archiveStats = stats(monthProjects, state.data.vendors);
+  const editionProjects = edition.cases.map((project) => ({ ...editionToProject(project, edition), vendorRecord: state.data.vendors.find((vendor) => vendor.id === 'openai') }));
+  const sourceProjects = state.view === 'edition' ? editionProjects : monthProjects;
+  const visibleProjects = sortProjects(filterProjects(sourceProjects, state.filters), state.filters);
+  const archiveStats = stats(sourceProjects, state.data.vendors);
   const hasFilters = state.filters.query || state.filters.model !== 'all' || state.filters.vendor !== 'all' || state.filters.region !== 'all' || state.filters.capability !== 'all' || state.filters.showcaseType !== 'all' || state.filters.mediaType !== 'all' || state.filters.sourceType !== 'all' || state.filters.playable !== 'all' || state.filters.featured !== 'all' || state.filters.sort !== 'latest';
   const cards = visibleProjects.length ? visibleProjects.map((project, index) => ProjectCard(project, index)).join('') : `<div class="empty-state"><span>NO MATCHES</span><h3>Nothing here yet.</h3><p>Try clearing a filter or searching a broader term.</p><button class="text-link" data-action="clear-filters">Reset the archive ↗</button></div>`;
-  app.innerHTML = `${header()}${Hero(month, archiveStats)}${MonthNavigation(state.data.months, state.filters.month)}${archiveIntro(month, visibleProjects, monthProjects.length)}${filters()}<main class="project-grid wrap">${cards}</main>${hasFilters ? `<p class="result-count wrap">Showing ${visibleProjects.length} of ${monthProjects.length} works in ${month.label}</p>` : ''}${coverage(archiveStats)}${capabilityRail()}${about()}${footer()}${state.selectedProject ? ProjectDetail(state.selectedProject) : ''}`;
+  app.innerHTML = `${header()}${Hero(month, archiveStats, state.view === 'edition' ? edition : null)}${viewSwitch(edition)}${state.view === 'archive' ? MonthNavigation(state.data.months, state.filters.month) : ''}${state.view === 'edition' ? editionIntro(edition, visibleProjects) : archiveIntro(month, visibleProjects, monthProjects.length)}${filters()}<main class="project-grid wrap">${cards}</main>${hasFilters ? `<p class="result-count wrap">Showing ${visibleProjects.length} of ${sourceProjects.length} works</p>` : ''}${coverage(archiveStats)}${capabilityRail()}${about()}${footer()}${state.selectedProject ? ProjectDetail(state.selectedProject) : ''}`;
   bindEvents();
 };
 
@@ -111,6 +131,8 @@ const bindEvents = () => {
     if (event.target === element || element.classList.contains('close-button')) { state.selectedProject = null; render(); }
   }));
   app.querySelectorAll('[data-action="month"]').forEach((button) => button.addEventListener('click', () => { state.filters.month = button.dataset.month; render(); document.querySelector('#gallery')?.scrollIntoView({ behavior: 'smooth' }); }));
+  app.querySelectorAll('[data-action="edition"]').forEach((button) => button.addEventListener('click', () => { state.view = 'edition'; state.filters = emptyFilters(); render(); document.querySelector('#gallery')?.scrollIntoView({ behavior: 'smooth' }); }));
+  app.querySelectorAll('[data-action="archive"]').forEach((button) => button.addEventListener('click', () => { state.view = 'archive'; state.filters = emptyFilters(); render(); document.querySelector('#gallery')?.scrollIntoView({ behavior: 'smooth' }); }));
   app.querySelectorAll('[data-action="clear-filters"]').forEach((button) => button.addEventListener('click', () => { state.filters = emptyFilters(); render(); }));
   app.querySelectorAll('[data-action="capability"]').forEach((button) => button.addEventListener('click', () => { state.filters.capability = button.dataset.capability; render(); document.querySelector('.filters')?.scrollIntoView({ behavior: 'smooth' }); }));
   app.querySelectorAll('[data-action="browse"]').forEach((button) => button.addEventListener('click', () => document.querySelector('#gallery')?.scrollIntoView({ behavior: 'smooth' })));

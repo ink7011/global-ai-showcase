@@ -19,4 +19,6 @@ assert.equal(filterProjects(records, { ...base, sourceType: 'official', playable
 assert.equal(filterProjects(records, { ...base, query: 'not-a-real-project' }).length, 0, 'empty state query works');
 assert.equal(sortProjects(records, { ...base, sort: 'oldest' })[0].event_date, '2025-08-07', 'oldest sort uses event date, not ingest date');
 assert.notEqual(sortProjects(records, base)[0].preview_type, 'unavailable', 'preview-unavailable records stay after visual records in the default gallery');
+const editionRecords = projects.slice(0, 2).map((project, index) => ({ ...records[0], id: `edition-${index}`, edition_rank: index === 0 ? 2 : 1, preview_type: 'video' }));
+assert.equal(sortProjects(editionRecords, base)[0].edition_rank, 1, 'model edition defaults to source rank order');
 console.log('Filter tests passed: defaults, month, showcase type, media type, region, combined filters, empty state and date sort.');

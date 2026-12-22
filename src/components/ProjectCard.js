@@ -8,6 +8,7 @@ export const ProjectCard = (project, index = 0) => `
     <button class="card-visual ${project.preview_type === 'unavailable' ? 'is-unavailable' : ''}" data-action="open-project" data-project-id="${project.id}" aria-label="Open ${project.title}">
       ${project.thumbnail?.url ? `<img src="${project.thumbnail.url}" alt="${project.thumbnail.alt}" loading="lazy" onerror="this.closest('.card-visual').classList.add('media-error');this.remove()">` : '<div class="visual-placeholder"><span>PREVIEW UNAVAILABLE</span><small>Source record retained</small></div>'}
       <span class="visual-index">${String(index + 1).padStart(2, '0')}</span>
+      ${project.edition_rank ? `<span class="edition-rank">#${project.edition_rank}</span>` : ''}
       <span class="media-pill">${mediaLabel(project)}</span>
       ${project.demo?.status === 'live' ? '<span class="demo-pill">● LIVE DEMO</span>' : ''}
     </button>

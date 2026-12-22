@@ -26,6 +26,7 @@ const vendors = await readJson('data/vendors.json');
 const models = await readJson('data/models.json');
 const projects = await readJson('data/projects.json');
 const mediaAssets = await readJson('data/media-assets.json');
+const editions = await readJson('data/model-editions.json');
 const months = await readJson('data/months.json');
 const december = await readJson('showcases/2026-12/index.json');
 
@@ -49,6 +50,13 @@ for (const model of models) {
 
 const projectIds = new Set();
 const mediaIds = new Set(mediaAssets.map((asset) => asset.id));
+if (!Array.isArray(editions) || editions.length === 0) fail('Model edition data is empty');
+for (const edition of editions) {
+  if (!edition.id || !edition.model_id || !Array.isArray(edition.cases)) fail(`Invalid model edition: ${edition.id ?? 'unknown'}`);
+  if (edition.cases.length !== edition.case_count) fail(`Edition case count mismatch: ${edition.id}`);
+  if (!unique(edition.cases.map((item) => item.edition_rank))) fail(`Edition ranks are not unique: ${edition.id}`);
+  if (edition.cases.some((item) => !item.source_url || !item.cover_url || !item.video_url)) fail(`Edition case missing primary media/source: ${edition.id}`);
+}
 if (!unique(mediaAssets.map((asset) => asset.id))) fail('Media manifest IDs are not unique');
 for (const project of projects) {
   for (const field of requiredProjectFields) if (!(field in project)) fail(`Missing ${field}: ${project.id ?? 'unknown project'}`);

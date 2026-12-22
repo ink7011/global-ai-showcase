@@ -12,6 +12,13 @@
 
 </div>
 
+## 模型版本专题：GPT-6.3 Astra Top 10
+
+首页默认展示 GPT-6.3 Astra 的公开 Top 10，保留原帖、封面、视频、Recipe、Demo 和归因证据。排序来自来源索引的公开互动顺序，**不是模型能力或作品质量排名**。完整的 19 条月度数据仍可通过网站的 **Research Archive** 查看。
+
+- [阅读 GPT-6.3 Astra Top 10 方法说明](showcases/2026-12/gpt-6-3-astra-top10.md)
+- [查看专题数据](data/model-editions.json)
+
 Global AI Showcase 是 SHUAMONE 维护的基础模型作品索引。我们记录模型实际参与构建的作品、可运行 Demo、源码、制作过程和原始来源，而不是模型新闻、产品目录或排行榜。
 
 ## 最新月度 Showcase

@@ -32,6 +32,7 @@ export const filterProjects = (projects, filters) => projects.filter((project) =
 export const sortProjects = (projects, filters) => [...projects].sort((first, second) => {
   if (first.preview_type === 'unavailable' && second.preview_type !== 'unavailable') return 1;
   if (second.preview_type === 'unavailable' && first.preview_type !== 'unavailable') return -1;
+  if (filters.sort === 'latest' && first.edition_rank && second.edition_rank) return first.edition_rank - second.edition_rank;
   if (filters.sort === 'featured') return Number(second.featured) - Number(first.featured) || second.added_at.localeCompare(first.added_at);
   if (filters.sort === 'oldest') return first.event_date.localeCompare(second.event_date);
   return second.event_date.localeCompare(first.event_date) || second.added_at.localeCompare(first.added_at);

@@ -12,6 +12,13 @@
 
 </div>
 
+## Model Edition: GPT-6.3 Astra Top 10
+
+The default gallery is now a focused **Top 10 model-version edition** for GPT-6.3 Astra, built from original posts, covers, videos, recipes and source trails. It is ranked by public engagement order in the source index — **not** by model capability or quality. The complete 19-case month remains available through the site's **Research Archive** view.
+
+- [Read the GPT-6.3 Astra Top 10 methodology](showcases/2026-12/gpt-6-3-astra-top10.md)
+- [Open the edition data](data/model-editions.json)
+
 Global AI Showcase is SHUAMONE's editorial archive of what approved frontier foundation models actually build. It is not a model leaderboard, product directory, or news feed. Each entry is a work with a source trail, a concrete model attribution, and the strongest available path to a live demo, video, or code.
 
 ## Latest Monthly Showcase
