@@ -33,3 +33,4 @@ Validated in the browser: landing page, mixed-aspect gallery, search, model/vend
 - External creator assets can change, be removed, or have embed restrictions after this run.
 - Daily refresh is scheduled for 01:00 UTC and now runs validation, link checks, build and Pages deployment. It never generates content automatically.
 - Desktop, gallery, detail and mobile screenshots were captured during browser QA; they are visible in the review conversation and were not committed as repository assets.
+- Model Edition QA: the deployed default view renders 10 GPT-6.3 Astra cards in source rank order; the Research Archive switch restores all 19 monthly cases.
