@@ -42,4 +42,4 @@ Scope inclusion is not case inclusion. Empty vendor coverage is intentional when
 
 ## Refresh policy
 
-The weekly workflow runs `npm run validate`, `npm run check-links` and `npm run build`. It does not invent new cases or silently rewrite attribution. Human review is required for new records, changed model attribution, removed demos, rights questions and evidence-level changes.
+The daily workflow runs `npm run validate`, `npm run check-links` and `npm run build`. It does not invent new cases or silently rewrite attribution. Human review is required for new records, changed model attribution, removed demos, rights questions and evidence-level changes.

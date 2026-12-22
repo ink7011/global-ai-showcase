@@ -61,4 +61,4 @@ The source model is evidence-first: official sources support official claims; cr
 - Most media is remotely linked to original source hosts; no third-party license is implied.
 - Some video hosts and social platforms are network-sensitive or block automated checks.
 - Browser QA verifies DOM behavior and endpoint reachability; it does not replace a human full-playthrough of every third-party Demo.
-- Weekly automation runs validation, link checks and build; content additions still require human review.
+- Daily automation runs tests, validation, link checks, build and Pages deployment; content additions still require human review.

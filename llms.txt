@@ -20,4 +20,4 @@ Every project has an evidence level, a source URL and a verification status. A c
 
 Approved vendors: OpenAI, Google DeepMind, Anthropic, xAI, Meta, Mistral AI, Amazon, NVIDIA, Cohere, DeepSeek, Alibaba, Z.ai, Moonshot AI, Tencent and MiniMax.
 
-The weekly GitHub Actions refresh validates data, checks external link reachability and builds the site. It does not invent content; human review is required for new cases.
+The daily GitHub Actions refresh validates data, checks external link reachability and builds the site. It does not invent content; human review is required for new cases.

@@ -77,7 +77,7 @@ npm run check-links
 
 The site is a Vite + vanilla JavaScript application. Content lives in JSON, and each month has its own archive index and capability report. GitHub Pages deployment is configured in `.github/workflows/deploy.yml`.
 
-`Weekly Showcase Refresh` runs every Monday to validate data, check links and build the site. It never fabricates cases; new content still requires human review.
+`Daily Showcase Refresh` runs every day at 01:00 UTC to validate data, check links and build the site. It never fabricates cases; new content still requires human review.
 
 ## How to Contribute
 

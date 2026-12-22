@@ -1,8 +1,8 @@
-name: Weekly Showcase Refresh
+name: Daily Showcase Refresh
 
 on:
   schedule:
-    - cron: '0 1 * * 1'
+    - cron: '0 1 * * *'
   workflow_dispatch:
 
 permissions:
@@ -11,7 +11,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages-weekly
+  group: pages-daily
   cancel-in-progress: true
 
 jobs:
@@ -34,7 +34,7 @@ jobs:
       - name: Write refresh summary
         run: |
           {
-            echo "## Weekly refresh"
+            echo "## Daily refresh"
             echo "- UTC date: $(date -u +%F)"
             echo "- Scope: data validation, external link reachability, production build and Pages deployment"
             echo "- Content changes: none generated automatically; human review required"

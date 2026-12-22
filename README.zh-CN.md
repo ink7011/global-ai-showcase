@@ -63,7 +63,7 @@ npm run check-links
 
 网站使用 Vite、原生 JavaScript、CSS 和 JSON。月度内容在 `showcases/YYYY-MM/` 下独立维护；GitHub Pages 部署配置位于 `.github/workflows/deploy.yml`。
 
-`Weekly Showcase Refresh` 每周一自动执行数据校验、外链检查和生产构建；不会自动虚构案例，新内容仍需人工审核。
+`Daily Showcase Refresh` 每天 01:00 UTC 自动执行数据校验、外链检查和生产构建；不会自动虚构案例，新内容仍需人工审核。
 
 ## 如何贡献
 

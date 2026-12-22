@@ -14,7 +14,7 @@
   <rect x="850" y="100" width="288" height="162" rx="10" class="box"/><text x="900" y="138" class="label">Visitor experience</text><text x="894" y="170" class="small">visual gallery + media cards</text><text x="894" y="192" class="small">search + 10 filter dimensions</text><text x="894" y="214" class="small">case detail + evidence trail</text><text x="894" y="236" class="small">monthly archive navigation</text>
   <path d="M234 181 H300" class="line"/><path d="M480 181 H546" class="line"/><path d="M782 181 H850" class="line"/>
   <rect x="300" y="316" width="180" height="62" rx="10" class="soft"/><text x="331" y="343" class="label">QA scripts</text><text x="326" y="363" class="small">test · validate · links</text>
-  <rect x="546" y="316" width="236" height="62" rx="10" class="soft"/><text x="582" y="343" class="label">Weekly workflow</text><text x="579" y="363" class="small">Monday audit + build</text>
+  <rect x="546" y="316" width="236" height="62" rx="10" class="soft"/><text x="582" y="343" class="label">Daily workflow</text><text x="579" y="363" class="small">Daily audit + deploy</text>
   <path d="M390 222 V316" class="line"/><path d="M664 316 V250" class="line"/>
   <text x="850" y="350" class="eyebrow">EVIDENCE ALWAYS</text><text x="850" y="378" class="small">Real work · real models · real sources</text>
 </svg>

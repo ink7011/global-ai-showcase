@@ -31,5 +31,5 @@ Validated in the browser: landing page, mixed-aspect gallery, search, model/vend
 - Only one case currently has no preview asset; the other 18 use original-source thumbnails or media.
 - Browser preview screenshots are not attached by the CLI. Use the live page and detail buttons for review.
 - External creator assets can change, be removed, or have embed restrictions after this run.
-- Weekly refresh is scheduled for Mondays at 01:00 UTC and now runs validation, link checks, build and Pages deployment. It never generates content automatically.
+- Daily refresh is scheduled for 01:00 UTC and now runs validation, link checks, build and Pages deployment. It never generates content automatically.
 - Desktop, gallery, detail and mobile screenshots were captured during browser QA; they are visible in the review conversation and were not committed as repository assets.
