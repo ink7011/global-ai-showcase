@@ -39,7 +39,7 @@ Every selected case has:
 | 9 | 6.3 Astra recreates the Sutro Baths in Blender | Third-party application | Video | Creator-reported |
 | 10 | A glass dark mode toggle | Third-party application | Video | Creator-reported |
 
-Other approved model families do not yet have ten eligible works in this edition feed. Current month examples for other models remain in the Research Archive; they are not silently mixed into the Astra Top 10.
+The site also displays a model-signal panel for other approved versions. Current signals are recorded in `data/model-signals.json`; versions below ten eligible works are marked sample-incomplete and are not padded into this Astra Top 10. Current monthly cases for those models remain in Research Archive.
 
 ## Evidence boundary
 

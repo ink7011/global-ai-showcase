@@ -4,13 +4,14 @@ const json = (url) => fetch(url).then((response) => {
 });
 
 export const loadData = async () => {
-  const [projects, models, vendors, months, editions, pendingVendors] = await Promise.all([
+  const [projects, models, vendors, months, editions, pendingVendors, modelSignals] = await Promise.all([
     json('./data/projects.json'),
     json('./data/models.json'),
     json('./data/vendors.json'),
     json('./data/months.json'),
     json('./data/model-editions.json'),
-    json('./data/pending-vendors.json')
+    json('./data/pending-vendors.json'),
+    json('./data/model-signals.json')
   ]);
   const modelMap = new Map(models.map((model) => [model.id, model]));
   const vendorMap = new Map(vendors.map((vendor) => [vendor.id, vendor]));
@@ -24,7 +25,8 @@ export const loadData = async () => {
     vendors,
     months,
     editions,
-    pendingVendors
+    pendingVendors,
+    modelSignals
   };
 };
 
@@ -56,4 +58,12 @@ export const evidenceLabels = {
   'developer-reported': 'Developer reported',
   'third-party-reported': 'Third-party reported',
   unverified: 'Unverified'
+};
+
+export const signalStatusLabels = {
+  top10_published: 'Top 10 published',
+  officially_observed: 'Officially observed',
+  version_needs_verification: 'Version needs verification',
+  older_observed_version: 'Older observed version',
+  sample_incomplete: 'Sample incomplete'
 };

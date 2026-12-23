@@ -14,10 +14,10 @@
 
 ## Model Edition: GPT-6.3 Astra Top 10
 
-The homepage is a cross-model product, not a single-model site. Its current lead edition is a focused **GPT-6.3 Astra Top 10**, built from original posts, covers, videos, recipes and source trails. It is ordered by public engagement in the source snapshot — **not** by capability or quality. The complete 19-case month remains in **Research Archive**. Other approved models remain visible as an explicit research watchlist until ten qualifying works can be sourced; no model is implied to have an edition before that.
+The homepage is a cross-model product, not a single-model site. Its current lead edition is a focused **GPT-6.3 Astra Top 10**, built from original posts, covers, videos, recipes and source trails. It is ordered by public engagement in the source snapshot — **not** by capability or quality. The complete 19-case month remains in **Research Archive**. The lead edition is not the whole product: the page also shows model signals for Gemini Helium, Qwen, DeepSeek, GLM, Kimi, Hunyuan and MiniMax, each with its current observed version/sample status. Versions below ten eligible works are marked sample-incomplete, not padded. All other approved vendors remain visible in the watchlist.
 
 - [Read the GPT-6.3 Astra Top 10 methodology](showcases/2026-12/gpt-6-3-astra-top10.md)
-- [Open the edition data](data/model-editions.json)
+- [Open the edition data](data/model-editions.json) · [Latest model signals](data/model-signals.json)
 
 Global AI Showcase is SHUAMONE's editorial archive of what approved frontier foundation models actually build. It is not a model leaderboard, product directory, or news feed. Each entry is a work with a source trail, a concrete model attribution, and the strongest available path to a live demo, video, or code.
 

@@ -1,4 +1,4 @@
-import { loadData, showcaseLabels, mediaLabels } from './utils/data.js';
+import { loadData, showcaseLabels, mediaLabels, signalStatusLabels } from './utils/data.js';
 import { emptyFilters, filterProjects, sortProjects } from './utils/filters.js';
 import { Hero } from './components/Hero.js';
 import { ProjectCard } from './components/ProjectCard.js';
@@ -38,7 +38,8 @@ const header = () => `
 const filters = (editionMode = false) => `
   <section class="filters wrap" aria-label="Filter projects">
     <div class="filter-search"><span>⌕</span><input data-filter="query" type="search" placeholder="Search works, models, capabilities…" value="${state.filters.query}" aria-label="Search works"></div>
-    ${editionMode ? '' : `${ModelFilter(state.data.models, state.filters.model)}${VendorFilter(state.data.vendors, state.filters.vendor)}<label class="filter-field"><span>Country / region</span><select data-filter="region"><option value="all">All places</option>${selectOptions(locationOptions(), state.filters.region)}</select></label>${CapabilityFilter(state.data.projects, state.filters.capability)}`}
+    ${ModelFilter(state.data.models, state.filters.model)}
+    ${editionMode ? '' : `${VendorFilter(state.data.vendors, state.filters.vendor)}<label class="filter-field"><span>Country / region</span><select data-filter="region"><option value="all">All places</option>${selectOptions(locationOptions(), state.filters.region)}</select></label>${CapabilityFilter(state.data.projects, state.filters.capability)}`}
     <label class="filter-field"><span>Showcase type</span><select data-filter="showcaseType"><option value="all">All types</option>${selectOptions(Object.keys(showcaseLabels), state.filters.showcaseType, showcaseLabels)}</select></label>
     <label class="filter-field"><span>Media type</span><select data-filter="mediaType"><option value="all">All media</option>${selectOptions(Object.keys(mediaLabels).filter((type) => type !== 'unavailable'), state.filters.mediaType, mediaLabels)}</select></label>
     <label class="filter-field"><span>Sort</span><select data-filter="sort"><option value="latest" ${state.filters.sort === 'latest' ? 'selected' : ''}>Latest</option><option value="featured" ${state.filters.sort === 'featured' ? 'selected' : ''}>Featured</option><option value="oldest" ${state.filters.sort === 'oldest' ? 'selected' : ''}>Oldest</option></select></label>
@@ -86,9 +87,17 @@ const capabilityRail = () => {
 };
 
 const modelWatchlist = () => {
-  const pending = state.data.pendingVendors.vendors;
-  const supportedModels = state.data.models.filter((model) => !pending.some((vendor) => vendor.vendor_id === model.vendor_id));
-  return `<section class="model-watchlist wrap"><div class="watchlist-heading"><div><p class="eyebrow">GLOBAL MODEL COVERAGE</p><h2>One lead edition.<br><em>More models tracked.</em></h2></div><p>15 vendors are approved for observation. Eight currently have works in the Research Archive. Only GPT-6.3 Astra has ten source-backed items in this edition; other versions are not implied to have Top 10 editions yet.</p></div><div class="edition-covered"><span>WITH ARCHIVE CASES</span>${supportedModels.map((model) => `<span class="coverage-chip">${model.family}</span>`).join('')}</div><div class="watchlist-grid">${pending.map((item) => `<article><span>${item.region} · WATCHLIST</span><h3>${item.vendor}</h3><p>${item.reason}</p></article>`).join('')}</div></section>`;
+  const signals = state.data.modelSignals.signals;
+  const signalCards = signals.map((item) => `
+    <article class="signal-card ${item.edition_status === 'top10_published' ? 'signal-card-featured' : ''}">
+      <div class="signal-meta"><span>${item.vendor}</span><span>${item.case_count} ${item.case_count === 1 ? 'case' : 'cases'}</span></div>
+      <h3>${item.model}</h3>
+      <p>${item.note}</p>
+      <div class="signal-status">${signalStatusLabels[item.version_status] ?? item.edition_status.replaceAll('_', ' ')}</div>
+      <a href="${item.source_url}" target="_blank" rel="noreferrer">${item.edition_status === 'top10_published' ? 'Open Top 10 edition' : 'View current source'} ↗</a>
+    </article>
+  `).join('');
+  return `<section class="model-watchlist wrap"><div class="watchlist-heading"><div><p class="eyebrow">LATEST MODEL SIGNALS / UPDATED ${state.data.modelSignals.updated_at}</p><h2>Many models.<br><em>Evidence in progress.</em></h2></div><p>All 15 approved vendors are tracked. Each version signal states what is known, what is current, and what still needs verification. A Top 10 appears only after ten eligible, source-backed works exist.</p></div><div class="signal-grid">${signalCards}</div></section>`;
 };
 
 const about = () => `
@@ -109,9 +118,9 @@ const render = () => {
   const sourceProjects = state.view === 'edition' ? editionProjects : monthProjects;
   const visibleProjects = sortProjects(filterProjects(sourceProjects, state.filters), state.filters);
   const archiveStats = stats(sourceProjects, state.data.vendors);
-  const hasFilters = state.filters.query || state.filters.region !== 'all' || state.filters.capability !== 'all' || state.filters.showcaseType !== 'all' || state.filters.mediaType !== 'all' || state.filters.sourceType !== 'all' || state.filters.playable !== 'all' || state.filters.featured !== 'all' || state.filters.sort !== 'latest' || (state.view === 'archive' && (state.filters.model !== 'all' || state.filters.vendor !== 'all'));
+  const hasFilters = state.filters.query || state.filters.region !== 'all' || state.filters.model !== 'all' || state.filters.capability !== 'all' || state.filters.showcaseType !== 'all' || state.filters.mediaType !== 'all' || state.filters.sourceType !== 'all' || state.filters.playable !== 'all' || state.filters.featured !== 'all' || state.filters.sort !== 'latest' || (state.view === 'archive' && state.filters.vendor !== 'all');
   const cards = visibleProjects.length ? visibleProjects.map((project, index) => ProjectCard(project, index)).join('') : `<div class="empty-state"><span>NO MATCHES</span><h3>Nothing here yet.</h3><p>Try clearing a filter or searching a broader term.</p><button class="text-link" data-action="clear-filters">Reset the archive ↗</button></div>`;
-  app.innerHTML = `${header()}${Hero(month, archiveStats, state.view === 'edition' ? edition : null)}${viewSwitch(edition)}${state.view === 'archive' ? MonthNavigation(state.data.months, state.filters.month) : ''}${state.view === 'edition' ? editionIntro(edition, visibleProjects) : archiveIntro(month, visibleProjects, monthProjects.length)}${filters(state.view === 'edition')}${state.view === 'edition' ? '<div class="edition-scope wrap"><span>ONE MODEL VERSION · TEN SELECTED WORKS</span><strong>GPT-6.3 Astra</strong><small>Full source links and creator attribution on every case.</small></div>' : ''}<main class="project-grid wrap ${state.view === 'edition' ? 'model-edition-grid' : 'research-archive-grid'}">${cards}</main>${hasFilters ? `<p class="result-count wrap">Showing ${visibleProjects.length} of ${sourceProjects.length} works</p>` : ''}${coverage(archiveStats)}${modelWatchlist()}${capabilityRail()}${about()}${footer()}${state.selectedProject ? ProjectDetail(state.selectedProject) : ''}`;
+  app.innerHTML = `${header()}${Hero(month, archiveStats, state.view === 'edition' ? edition : null)}${viewSwitch(edition)}${state.view === 'archive' ? MonthNavigation(state.data.months, state.filters.month) : ''}${state.view === 'edition' ? editionIntro(edition, visibleProjects) : archiveIntro(month, visibleProjects, monthProjects.length)}${filters(state.view === 'edition')}${state.view === 'edition' ? '<div class="edition-scope wrap"><span>ONE MODEL VERSION · TEN SELECTED WORKS</span><strong>GPT-6.3 Astra</strong><small>Full source links and creator attribution on every case.</small></div>' : ''}${state.view === 'edition' && state.filters.model !== 'all' ? `<p class="edition-scope-note wrap">This view is the GPT-6.3 Astra Top 10. “${state.data.models.find((model) => model.id === state.filters.model)?.name}” is tracked below, but does not currently have a ten-work edition; clear Model filter to see the lead edition.</p>` : ''}<main class="project-grid wrap ${state.view === 'edition' ? 'model-edition-grid' : 'research-archive-grid'}">${cards}</main>${hasFilters ? `<p class="result-count wrap">Showing ${visibleProjects.length} of ${sourceProjects.length} works</p>` : ''}${coverage(archiveStats)}${modelWatchlist()}${capabilityRail()}${about()}${footer()}${state.selectedProject ? ProjectDetail(state.selectedProject) : ''}`;
   bindEvents();
 };
 

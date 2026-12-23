@@ -28,6 +28,7 @@ const projects = await readJson('data/projects.json');
 const mediaAssets = await readJson('data/media-assets.json');
 const editions = await readJson('data/model-editions.json');
 const pendingVendors = await readJson('data/pending-vendors.json');
+const modelSignals = await readJson('data/model-signals.json');
 const months = await readJson('data/months.json');
 const december = await readJson('showcases/2026-12/index.json');
 
@@ -54,6 +55,13 @@ for (const model of models) {
 const projectIds = new Set();
 const mediaIds = new Set(mediaAssets.map((asset) => asset.id));
 if (!Array.isArray(editions) || editions.length === 0) fail('Model edition data is empty');
+if (!modelSignals || !Array.isArray(modelSignals.signals)) fail('Model signal data is missing');
+for (const signal of modelSignals.signals) {
+  if (!vendors.some((vendor) => vendor.name === signal.vendor)) fail(`Model signal vendor not approved: ${signal.vendor}`);
+  if (!Number.isInteger(signal.case_count) || signal.case_count < 0) fail(`Invalid model signal case count: ${signal.model_id}`);
+  if (signal.edition_status === 'top10_published' && signal.case_count !== 10) fail(`Published Top 10 must contain ten cases: ${signal.model_id}`);
+}
+if (new Set(modelSignals.signals.map((signal) => signal.vendor)).size !== vendors.length) fail('Model signals must cover every approved vendor');
 for (const edition of editions) {
   if (!edition.id || !edition.model_id || !Array.isArray(edition.cases)) fail(`Invalid model edition: ${edition.id ?? 'unknown'}`);
   if (!models.some((model) => model.id === edition.model_id && model.vendor_id === 'openai')) fail(`Edition model is not registered under the expected vendor: ${edition.id}`);

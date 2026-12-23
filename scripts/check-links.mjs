@@ -3,7 +3,7 @@ import path from 'node:path';
 import process from 'node:process';
 
 const root = process.cwd();
-const files = ['data/vendors.json', 'data/models.json', 'data/projects.json', 'data/months.json', 'data/media-assets.json', 'data/attribution-evidence-report.json', 'data/pending-vendors.json', 'data/model-editions.json'];
+const files = ['data/vendors.json', 'data/models.json', 'data/projects.json', 'data/months.json', 'data/media-assets.json', 'data/attribution-evidence-report.json', 'data/pending-vendors.json', 'data/model-editions.json', 'data/model-signals.json'];
 const urls = new Set();
 const demoUrls = new Set();
 const localFiles = new Set();

@@ -14,10 +14,10 @@
 
 ## 模型版本专题：GPT-6.3 Astra Top 10
 
-网站是跨模型产品，不属于单一模型。首页当前主推 GPT-6.3 Astra 公开 Top 10，保留原帖、封面、视频、Recipe、Demo 和归因证据。排序来自来源索引的公开互动顺序，**不是模型能力或作品质量排名**。完整的 19 条月度数据仍可通过 **Research Archive** 查看。其他批准模型在找到足够的真实来源前会显示为待观察清单，不会暗示已有专题或案例。
+网站是跨模型产品，不属于单一模型。首页当前主推 GPT-6.3 Astra 公开 Top 10，保留原帖、封面、视频、Recipe、Demo 和归因证据。排序来自来源索引的公开互动顺序，**不是模型能力或作品质量排名**。完整的 19 条月度数据仍可通过 **Research Archive** 查看。这不是全站只看 Astra：页面还展示 Gemini Helium、Qwen、DeepSeek、GLM、Kimi、Hunyuan、MiniMax 的最新已观察版本与案例数。少于十条合格作品的版本标为“样本未满”，不凑数；其他批准厂商也保留在待观察清单。
 
 - [阅读 GPT-6.3 Astra Top 10 方法说明](showcases/2026-12/gpt-6-3-astra-top10.md)
-- [查看专题数据](data/model-editions.json)
+- [查看专题数据](data/model-editions.json) · [查看各模型最新信号](data/model-signals.json)
 
 Global AI Showcase 是 SHUAMONE 维护的基础模型作品索引。我们记录模型实际参与构建的作品、可运行 Demo、源码、制作过程和原始来源，而不是模型新闻、产品目录或排行榜。
 
