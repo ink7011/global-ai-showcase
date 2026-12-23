@@ -548,5 +548,797 @@
     "media_source_url": "https://opengraph.githubassets.com/1/MiniMax-AI/Mini-Agent",
     "media_rights": "source_linked",
     "media_verified_at": "2026-12-21"
+  },
+  {
+    "id": "2026-12-anthropic-claude-cookbook-customer-service-agent",
+    "title": "Claude Cookbook — Customer Service Agent",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://opengraph.githubassets.com/1/anthropics/claude-cookbooks",
+      "alt": "Claude Cookbook — Customer Service Agent — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://opengraph.githubassets.com/1/anthropics/claude-cookbooks",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-anthropic-claude-cookbook-vision-and-chart-understanding",
+    "title": "Claude Cookbook — Vision and Chart Understanding",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://opengraph.githubassets.com/1/anthropics/claude-cookbooks",
+      "alt": "Claude Cookbook — Vision and Chart Understanding — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://opengraph.githubassets.com/1/anthropics/claude-cookbooks",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-anthropic-claude-cookbook-pdf-upload-summarization",
+    "title": "Claude Cookbook — PDF Upload Summarization",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://opengraph.githubassets.com/1/anthropics/claude-cookbooks",
+      "alt": "Claude Cookbook — PDF Upload Summarization — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://opengraph.githubassets.com/1/anthropics/claude-cookbooks",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-xai-grok-cookbook-podcast-from-a-link",
+    "title": "Grok Cookbook — Podcast from a Link",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://github.com/user-attachments/assets/89b8b288-5d25-4424-a0a1-2348de64f31c",
+      "alt": "Grok Cookbook — Podcast from a Link — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://github.com/user-attachments/assets/89b8b288-5d25-4424-a0a1-2348de64f31c",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-xai-grok-cookbook-web-voice-agent",
+    "title": "Grok Cookbook — Web Voice Agent",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://github.com/user-attachments/assets/89b8b288-5d25-4424-a0a1-2348de64f31c",
+      "alt": "Grok Cookbook — Web Voice Agent — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://github.com/user-attachments/assets/89b8b288-5d25-4424-a0a1-2348de64f31c",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-xai-grok-cookbook-bug-report-to-fix",
+    "title": "Grok Cookbook — Bug Report to Fix",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://github.com/user-attachments/assets/89b8b288-5d25-4424-a0a1-2348de64f31c",
+      "alt": "Grok Cookbook — Bug Report to Fix — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://github.com/user-attachments/assets/89b8b288-5d25-4424-a0a1-2348de64f31c",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-meta-llama-cookbook-llama-4-scout-long-context",
+    "title": "Llama Cookbook — Llama 4 Scout long context",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://opengraph.githubassets.com/1/meta-llama/llama-cookbook",
+      "alt": "Llama Cookbook — Llama 4 Scout long context — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://opengraph.githubassets.com/1/meta-llama/llama-cookbook",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-meta-llama-cookbook-research-paper-analyzer",
+    "title": "Llama Cookbook — Research Paper Analyzer",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://opengraph.githubassets.com/1/meta-llama/llama-cookbook",
+      "alt": "Llama Cookbook — Research Paper Analyzer — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://opengraph.githubassets.com/1/meta-llama/llama-cookbook",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-meta-llama-cookbook-book-character-mind-map",
+    "title": "Llama Cookbook — Book Character Mind Map",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://opengraph.githubassets.com/1/meta-llama/llama-cookbook",
+      "alt": "Llama Cookbook — Book Character Mind Map — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://opengraph.githubassets.com/1/meta-llama/llama-cookbook",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-mistral-ai-mistral-cookbook-mistral-ocr-with-gradio",
+    "title": "Mistral Cookbook — Mistral OCR with Gradio",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+      "alt": "Mistral Cookbook — Mistral OCR with Gradio — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-mistral-ai-mistral-cookbook-chat-with-pdf",
+    "title": "Mistral Cookbook — Chat with PDF",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+      "alt": "Mistral Cookbook — Chat with PDF — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-mistral-ai-mistral-cookbook-bank-support-agent",
+    "title": "Mistral Cookbook — Bank Support Agent",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+      "alt": "Mistral Cookbook — Bank Support Agent — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-amazon-amazon-ai-samples-nova-multimodal-understanding",
+    "title": "Amazon AI Samples — Nova Multimodal Understanding",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://opengraph.githubassets.com/1/aws-samples/amazon-ai-samples",
+      "alt": "Amazon AI Samples — Nova Multimodal Understanding — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://opengraph.githubassets.com/1/aws-samples/amazon-ai-samples",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-amazon-amazon-ai-samples-nova-2-sonic-speech-to-speech",
+    "title": "Amazon AI Samples — Nova 2 Sonic Speech-to-Speech",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://opengraph.githubassets.com/1/aws-samples/amazon-ai-samples",
+      "alt": "Amazon AI Samples — Nova 2 Sonic Speech-to-Speech — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://opengraph.githubassets.com/1/aws-samples/amazon-ai-samples",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-amazon-amazon-nova-act-browser-agent-tutorials",
+    "title": "Amazon Nova Act — Browser Agent Tutorials",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://opengraph.githubassets.com/1/aws-samples/amazon-ai-samples",
+      "alt": "Amazon Nova Act — Browser Agent Tutorials — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://opengraph.githubassets.com/1/aws-samples/amazon-ai-samples",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-nvidia-nemo-aligner-nemotron-alignment-workflow",
+    "title": "NeMo-Aligner — Nemotron Alignment Workflow",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://www.nvidia.com/content/dam/en-zz/Solutions/ai-data-science/llama-nemotron/nemotron-3-og.jpg",
+      "alt": "NeMo-Aligner — Nemotron Alignment Workflow — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/ai-data-science/llama-nemotron/nemotron-3-og.jpg",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-nvidia-nemotron-4-alignment-artifacts",
+    "title": "Nemotron-4 Alignment Artifacts",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://www.nvidia.com/content/dam/en-zz/Solutions/ai-data-science/llama-nemotron/nemotron-3-og.jpg",
+      "alt": "Nemotron-4 Alignment Artifacts — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/ai-data-science/llama-nemotron/nemotron-3-og.jpg",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-cohere-cohere-notebooks-vanilla-rag",
+    "title": "Cohere Notebooks — Vanilla RAG",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://opengraph.githubassets.com/1/cohere-ai/cohere-toolkit",
+      "alt": "Cohere Notebooks — Vanilla RAG — repository preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://opengraph.githubassets.com/1/cohere-ai/cohere-toolkit",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-cohere-cohere-notebooks-multi-step-spotify-tool-use",
+    "title": "Cohere Notebooks — Multi-step Spotify Tool Use",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://opengraph.githubassets.com/1/cohere-ai/cohere-toolkit",
+      "alt": "Cohere Notebooks — Multi-step Spotify Tool Use — repository preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://opengraph.githubassets.com/1/cohere-ai/cohere-toolkit",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-cohere-cohere-notebooks-data-analyst-agent",
+    "title": "Cohere Notebooks — Data Analyst Agent",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://opengraph.githubassets.com/1/cohere-ai/cohere-toolkit",
+      "alt": "Cohere Notebooks — Data Analyst Agent — repository preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://opengraph.githubassets.com/1/cohere-ai/cohere-toolkit",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-google-deepmind-google-helium-ball-track",
+    "title": "3D-printable ball track engineering",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/robotics_hardware_engineering_shelf.original.png",
+      "alt": "3D-printable ball track engineering — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/robotics_hardware_engineering_shelf.original.png",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-alibaba-qwen-coder-tool-call",
+    "title": "Qwen3-Coder tool-call example",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://opengraph.githubassets.com/1/QwenLM/Qwen-Agent",
+      "alt": "Qwen3-Coder tool-call example — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://opengraph.githubassets.com/1/QwenLM/Qwen-Agent",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-alibaba-qwen-vl-tool-call",
+    "title": "Qwen3-VL image and web tool-call example",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://opengraph.githubassets.com/1/QwenLM/Qwen-Agent",
+      "alt": "Qwen3-VL image and web tool-call example — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://opengraph.githubassets.com/1/QwenLM/Qwen-Agent",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-deepseek-deepseek-v41-flash-release",
+    "title": "DeepSeek-V4.1-Flash-1214 release and API example",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "alt": "DeepSeek-V4.1-Flash-1214 release and API example — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-deepseek-deepseek-integration-examples",
+    "title": "DeepSeek integration examples collection",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://opengraph.githubassets.com/1/deepseek-ai/awesome-deepseek-integration",
+      "alt": "DeepSeek integration examples collection — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://opengraph.githubassets.com/1/deepseek-ai/awesome-deepseek-integration",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-z-ai-glm5-open-model-release",
+    "title": "GLM-5 open model and agentic engineering release",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://opengraph.githubassets.com/1/zai-org/GLM-5",
+      "alt": "GLM-5 open model and agentic engineering release — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://opengraph.githubassets.com/1/zai-org/GLM-5",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-z-ai-glm-open-deep-research-glm45-air",
+    "title": "Open Deep Research with GLM-4.5-Air",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://github.com/user-attachments/assets/052f2ed3-c664-4a4f-8ec2-074349dcaa3f",
+      "alt": "Open Deep Research with GLM-4.5-Air — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://github.com/user-attachments/assets/052f2ed3-c664-4a4f-8ec2-074349dcaa3f",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-moonshot-ai-kimi-code-cli-session-workflow",
+    "title": "Kimi Code CLI session and subagent workflow",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://opengraph.githubassets.com/1/MoonshotAI/kimi-code",
+      "alt": "Kimi Code CLI session and subagent workflow — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://opengraph.githubassets.com/1/MoonshotAI/kimi-code",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-moonshot-ai-kimi-code-video-input",
+    "title": "Kimi Code video input and screen-to-code workflow",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/media/intro.gif",
+      "alt": "Kimi Code video input and screen-to-code workflow — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/media/intro.gif",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-tencent-hy-world-2-world-generation",
+    "title": "HY-World 2.0 text/image to explorable 3D world",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/Tencent-Hunyuan/HY-World-2.0/main/assets/teaser.png",
+      "alt": "HY-World 2.0 text/image to explorable 3D world — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/HY-World-2.0/main/assets/teaser.png",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-tencent-hy-world-2-reconstruction",
+    "title": "HY-World 2.0 world reconstruction workflow",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/Tencent-Hunyuan/HY-World-2.0/main/assets/teaser.png",
+      "alt": "HY-World 2.0 world reconstruction workflow — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/HY-World-2.0/main/assets/teaser.png",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-minimax-minimax-m4-model-release",
+    "title": "MiniMax M4 text model release",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://filecdn.minimax.chat/public/m4-home-20261201/hero-poster.webp",
+      "alt": "MiniMax M4 text model release — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://filecdn.minimax.chat/public/m4-home-20261201/hero-poster.webp",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
+  },
+  {
+    "id": "2026-12-minimax-minimax-m31-flash-release",
+    "title": "MiniMax M3.1 Flash release",
+    "preview_type": "project_preview",
+    "media_types": [
+      "image",
+      "project_preview"
+    ],
+    "thumbnail": {
+      "type": "image",
+      "url": "https://filecdn.minimax.chat/public/m4-home-20261201/hero-poster.webp",
+      "alt": "MiniMax M3.1 Flash release — source preview"
+    },
+    "gallery": [],
+    "video": null,
+    "demo": {
+      "url": null,
+      "status": "not_available",
+      "checked_at": "2026-12-23"
+    },
+    "media_source_url": "https://filecdn.minimax.chat/public/m4-home-20261201/hero-poster.webp",
+    "media_rights": "source_linked",
+    "media_verified_at": "2026-12-23"
   }
 ]

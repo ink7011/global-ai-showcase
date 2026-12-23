@@ -14,7 +14,7 @@
 
 ## 模型版本专题：GPT-6.3 Astra Top 10
 
-网站是跨模型产品，不属于单一模型。首页当前主推 GPT-6.3 Astra 公开 Top 10，保留原帖、封面、视频、Recipe、Demo 和归因证据。排序来自来源索引的公开互动顺序，**不是模型能力或作品质量排名**。完整的 19 条月度数据仍可通过 **Research Archive** 查看。这不是全站只看 Astra：页面还展示 Gemini Helium、Qwen、DeepSeek、GLM、Kimi、Hunyuan、MiniMax 的最新已观察版本与案例数。少于十条合格作品的版本标为“样本未满”，不凑数；其他批准厂商也保留在待观察清单。
+网站是跨模型产品，不属于单一模型。首页当前主推 GPT-6.3 Astra 公开 Top 10，保留原帖、封面、视频、Recipe、Demo 和归因证据。排序来自来源索引的公开互动顺序，**不是模型能力或作品质量排名**。完整的 **52 条**月度数据仍可通过 **Research Archive** 查看。模型版本追踪表覆盖 15 家批准厂商，并显示版本信号与实际 case 数：15 家批准厂商现在均有来源 case；14 家至少有 3 条，NVIDIA 当前有 2 条，仍缺一条不同的具体作品。版本名与核验状态在追踪表中明确标注。
 
 - [阅读 GPT-6.3 Astra Top 10 方法说明](showcases/2026-12/gpt-6-3-astra-top10.md)
 - [查看专题数据](data/model-editions.json) · [查看各模型最新信号](data/model-signals.json)
@@ -25,7 +25,7 @@ Global AI Showcase 是 SHUAMONE 维护的基础模型作品索引。我们记录
 
 ### [2026 年 12 月 — Demo First](showcases/2026-12/README.zh-CN.md)
 
-首期保留 **19 个可追溯研究案例**，覆盖互动创作、3D 重建、多模态推理、编码和机器人工作流。首页当前主推 GPT-6.3 Astra 十条精选；其他批准模型仍可在 Research Archive 和待观察清单查看，达到十条可靠信源后再开独立版本专题。
+首期保留 **52 个可追溯研究案例**，覆盖互动创作、3D 重建、多模态推理、编码和机器人工作流。首页主推 GPT-6.3 Astra 十条精选，但完整模型版本追踪和 Research Archive 保留其他所有模型与 case。
 
 ![Global AI Showcase V2 架构示意图](docs/architecture.svg)
 
@@ -52,7 +52,7 @@ Global AI Showcase 是 SHUAMONE 维护的基础模型作品索引。我们记录
 
 厂商进入观察范围不代表每个版本或每个月都必须有案例。没有可靠作品时，宁可保持 watchlist，也不补写未经证实的内容。
 
-查看[待收录厂商清单](data/pending-vendors.json)和[架构审计](reports/architecture-audit-2026-12-22.md)，了解数据来源、信息架构和当前 7 家待收录厂商。
+查看[待收录厂商清单](data/pending-vendors.json)和[架构审计](reports/architecture-audit-2026-12-22.md)，了解数据来源、信息架构和候选来源。
 
 ## 证据规范
 

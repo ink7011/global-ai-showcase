@@ -61,19 +61,24 @@ if (!modelCandidates || !Array.isArray(modelCandidates.candidates)) fail('Model 
 for (const candidate of modelCandidates.candidates) {
   if (!vendors.some((vendor) => vendor.name === candidate.vendor)) fail(`Candidate vendor not approved: ${candidate.vendor}`);
   if (!isUrl(candidate.source_url)) fail(`Candidate source is invalid: ${candidate.vendor}`);
-  if (candidate.status !== 'candidate') fail(`Candidate status must remain candidate: ${candidate.vendor}`);
+  if (!['candidate', 'promoted_to_archive'].includes(candidate.status)) fail(`Invalid candidate source status: ${candidate.vendor}`);
 }
 for (const signal of modelSignals.signals) {
   if (!vendors.some((vendor) => vendor.name === signal.vendor)) fail(`Model signal vendor not approved: ${signal.vendor}`);
   if (!Number.isInteger(signal.case_count) || signal.case_count < 0) fail(`Invalid model signal case count: ${signal.model_id}`);
-  if (signal.edition_status === 'top10_published' && signal.case_count !== 10) fail(`Published Top 10 must contain ten cases: ${signal.model_id}`);
+  if (signal.edition_status === 'top10_published' && !editions.some((edition) => edition.model_id === signal.model_id && edition.cases.length === 10)) fail(`Published Top 10 must have a ten-case edition: ${signal.model_id}`);
 }
 if (new Set(modelSignals.signals.map((signal) => signal.vendor)).size !== vendors.length) fail('Model signals must cover every approved vendor');
+const actualCaseCounts = Object.fromEntries(vendors.map((vendor) => [vendor.id, projects.filter((project) => project.vendor_id === vendor.id).length]));
+for (const signal of modelSignals.signals) {
+  const vendorId = vendors.find((vendor) => vendor.name === signal.vendor)?.id;
+  if (vendorId && signal.case_count !== actualCaseCounts[vendorId]) fail(`Model signal case count mismatch: ${signal.vendor}`);
+}
 for (const edition of editions) {
   if (!edition.id || !edition.model_id || !Array.isArray(edition.cases)) fail(`Invalid model edition: ${edition.id ?? 'unknown'}`);
   if (!models.some((model) => model.id === edition.model_id && model.vendor_id === 'openai')) fail(`Edition model is not registered under the expected vendor: ${edition.id}`);
   if (edition.cases.length !== edition.case_count) fail(`Edition case count mismatch: ${edition.id}`);
-  if (edition.cases.length !== 10) fail(`Only Top 10 editions are currently publishable: ${edition.id}`);
+  if (edition.case_count > 10) fail(`Model edition exceeds Top 10 limit: ${edition.id}`);
   if (!unique(edition.cases.map((item) => item.edition_rank))) fail(`Edition ranks are not unique: ${edition.id}`);
   if (!unique(edition.cases.map((item) => item.id))) fail(`Edition case IDs are not unique: ${edition.id}`);
   if (edition.cases.some((item, index) => item.edition_rank !== index + 1)) fail(`Edition ranks must be contiguous from 1 to 10: ${edition.id}`);
@@ -122,6 +127,7 @@ if (december.month !== '2026-12') fail('December index has the wrong month');
 if (!unique(december.project_ids)) fail('December project IDs are not unique');
 for (const id of december.project_ids) if (!projectIds.has(id)) fail(`December index references unknown project: ${id}`);
 if (december.project_ids.length !== projects.filter((project) => project.month === '2026-12').length) fail('December index does not match project data');
+if (december.project_ids.length !== months.find((month) => month.id === '2026-12')?.project_count) fail('December month count does not match project data');
 for (const edition of editions) {
   for (const editionCase of edition.cases) {
     if (projects.some((project) => project.id === editionCase.id) && edition.id === 'gpt-6-3-astra-top10') fail(`Edition case must not replace a monthly archive record: ${editionCase.id}`);

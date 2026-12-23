@@ -14,7 +14,7 @@
 
 ## Model Edition: GPT-6.3 Astra Top 10
 
-The homepage is a cross-model product, not a single-model site. Its current lead edition is a focused **GPT-6.3 Astra Top 10**, built from original posts, covers, videos, recipes and source trails. It is ordered by public engagement in the source snapshot — **not** by capability or quality. The complete 19-case month remains in **Research Archive**. The lead edition is not the whole product: the page also shows model signals for Gemini Helium, Qwen, DeepSeek, GLM, Kimi, Hunyuan and MiniMax, each with its current observed version/sample status. Versions below ten eligible works are marked sample-incomplete, not padded. All other approved vendors remain visible in the watchlist.
+The homepage is a cross-model product, not a single-model site. Its current lead edition is a focused **GPT-6.3 Astra Top 10**, built from original posts, covers, videos, recipes and source trails. It is ordered by public engagement in the source snapshot — **not** by capability or quality. The complete **52-case** month remains in **Research Archive**. All 15 approved vendors now have source-backed cases. Fourteen vendors have at least three; NVIDIA has two and is still being researched for one more distinct case. Versions below ten eligible works are never padded into Top 10.
 
 - [Read the GPT-6.3 Astra Top 10 methodology](showcases/2026-12/gpt-6-3-astra-top10.md)
 - [Open the edition data](data/model-editions.json) · [Latest model signals](data/model-signals.json)
@@ -25,7 +25,7 @@ Global AI Showcase is SHUAMONE's editorial archive of what approved frontier fou
 
 ### [December 2026 — Demo First](showcases/2026-12/README.md)
 
-The first issue retains **19 traceable research cases** across interactive creation, 3D reconstruction, multimodal reasoning, coding and robotics. The homepage curates ten GPT-6.3 Astra works as its current lead edition; other approved models remain visible through the Research Archive and watchlist until enough source-backed works exist for their own edition.
+The first issue retains **52 traceable research cases** across interactive creation, 3D reconstruction, multimodal reasoning, coding and robotics. The homepage curates ten GPT-6.3 Astra works as its current lead edition; the multi-model version tracker and Research Archive retain every other model and case.
 
 ![Global AI Showcase V2 architecture](docs/architecture.svg)
 
@@ -51,7 +51,7 @@ Live availability can change. The repository records the verification date and d
 
 The observation scope contains 15 approved foundation-model vendors across international and China regions. See the full [vendor database](data/vendors.json) and [model database](data/models.json). Vendor inclusion does not imply that every release or month will have a case.
 
-See the [pending vendor register](data/pending-vendors.json) for the seven approved vendors currently on watchlist without a qualifying case. The [architecture audit](reports/architecture-audit-2026-12-22.md) explains the data sources, pipeline and information architecture.
+See the [candidate source register](data/model-case-candidates.json) for source material still awaiting case-level review. The [architecture audit](reports/architecture-audit-2026-12-22.md) explains the data sources, pipeline and information architecture.
 
 ## Explore by Capability
 

@@ -38,8 +38,7 @@ const header = () => `
 const filters = (editionMode = false) => `
   <section class="filters wrap" aria-label="Filter projects">
     <div class="filter-search"><span>⌕</span><input data-filter="query" type="search" placeholder="Search works, models, capabilities…" value="${state.filters.query}" aria-label="Search works"></div>
-    ${ModelFilter(state.data.models, state.filters.model)}
-    ${editionMode ? '' : `${VendorFilter(state.data.vendors, state.filters.vendor)}<label class="filter-field"><span>Country / region</span><select data-filter="region"><option value="all">All places</option>${selectOptions(locationOptions(), state.filters.region)}</select></label>${CapabilityFilter(state.data.projects, state.filters.capability)}`}
+    ${editionMode ? '' : `${ModelFilter(state.data.models, state.filters.model)}${VendorFilter(state.data.vendors, state.filters.vendor)}<label class="filter-field"><span>Country / region</span><select data-filter="region"><option value="all">All places</option>${selectOptions(locationOptions(), state.filters.region)}</select></label>${CapabilityFilter(state.data.projects, state.filters.capability)}`}
     <label class="filter-field"><span>Showcase type</span><select data-filter="showcaseType"><option value="all">All types</option>${selectOptions(Object.keys(showcaseLabels), state.filters.showcaseType, showcaseLabels)}</select></label>
     <label class="filter-field"><span>Media type</span><select data-filter="mediaType"><option value="all">All media</option>${selectOptions(Object.keys(mediaLabels).filter((type) => type !== 'unavailable'), state.filters.mediaType, mediaLabels)}</select></label>
     <label class="filter-field"><span>Sort</span><select data-filter="sort"><option value="latest" ${state.filters.sort === 'latest' ? 'selected' : ''}>Latest</option><option value="featured" ${state.filters.sort === 'featured' ? 'selected' : ''}>Featured</option><option value="oldest" ${state.filters.sort === 'oldest' ? 'selected' : ''}>Oldest</option></select></label>
@@ -88,17 +87,14 @@ const capabilityRail = () => {
 
 const modelWatchlist = () => {
   const signals = state.data.modelSignals.signals;
-  const signalCards = signals.map((item) => `
-    <article class="signal-card ${item.edition_status === 'top10_published' ? 'signal-card-featured' : ''}">
-      <div class="signal-meta"><span>${item.vendor}</span><span>${item.case_count} ${item.case_count === 1 ? 'case' : 'cases'}</span></div>
-      <h3>${item.latest_version}</h3>
-      <p>${item.note}</p>
-      <div class="signal-status">${signalStatusLabels[item.version_status] ?? item.edition_status.replaceAll('_', ' ')}</div>
-      <a href="${item.source_url}" target="_blank" rel="noreferrer">${item.edition_status === 'top10_published' ? 'Open Top 10 edition' : 'View current source'} ↗</a>
-    </article>
-  `).join('');
-  const candidates = state.data.modelCandidates.candidates.map((item) => `<article class="candidate-card"><div class="signal-meta"><span>${item.vendor}</span><span>${item.case_type.replaceAll('_', ' ')}</span></div><h3>${item.title}</h3><p>${item.description}</p><a href="${item.source_url}" target="_blank" rel="noreferrer">Open candidate source ↗</a><small>${item.why_not_case}</small></article>`).join('');
-  return `<section class="model-watchlist wrap"><div class="watchlist-heading"><div><p class="eyebrow">LATEST MODEL SIGNALS / UPDATED ${state.data.modelSignals.updated_at}</p><h2>Many models.<br><em>Evidence in progress.</em></h2></div><p>All 15 approved vendors are tracked. Each version signal states what is known, what is current, and what still needs verification. A Top 10 appears only after ten eligible, source-backed works exist.</p></div><div class="signal-grid">${signalCards}</div><div class="candidate-heading"><span>CASE CANDIDATES / HUMAN REVIEW REQUIRED</span><p>These are real official or developer sources discovered today. They are not promoted to Showcase until a specific output, exact model attribution and media evidence are reviewed.</p></div><div class="candidate-grid">${candidates}</div></section>`;
+  const candidates = state.data.modelCandidates.candidates;
+  const rows = signals.map((item) => {
+    const vendorId = state.data.vendors.find((vendor) => vendor.name === item.vendor)?.id;
+    const cases = state.data.projects.filter((project) => project.vendor_id === vendorId).length;
+    const vendorCandidates = candidates.filter((candidate) => candidate.vendor_id === vendorId);
+    return `<article class="signal-row ${item.edition_status === 'top10_published' ? 'signal-row-featured' : ''} ${cases < 3 ? 'signal-row-gap' : ''}"><div class="signal-vendor"><span>${item.region ?? state.data.vendors.find((vendor) => vendor.id === vendorId)?.region}</span><h3>${item.vendor}</h3></div><div class="signal-version"><span>LATEST VERSION SIGNAL</span><strong>${item.latest_version}</strong><small>${signalStatusLabels[item.version_status] ?? item.edition_status.replaceAll('_', ' ')}</small></div><div class="signal-case-count"><span>RESEARCH ARCHIVE</span><strong>${cases}</strong><small>${vendorCandidates.length} candidate sources · human review</small></div><div class="signal-links">${item.edition_id ? `<button class="signal-edition-link" data-action="edition">Open Top 10 →</button>` : ''}<a href="${item.source_url}" target="_blank" rel="noreferrer">Source ↗</a></div><p class="signal-note">${item.note}</p>${vendorCandidates.length ? `<details class="signal-candidates"><summary>Candidate case sources (${vendorCandidates.length})</summary><div>${vendorCandidates.map((candidate) => `<a href="${candidate.source_url}" target="_blank" rel="noreferrer"><strong>${candidate.title}</strong><span>${candidate.description}</span><small>${candidate.why_not_case}</small></a>`).join('')}</div></details>` : ''}</article>`;
+  }).join('');
+  return `<section class="model-watchlist wrap"><div class="watchlist-heading"><div><p class="eyebrow">MODEL-VERSION TRACKER / UPDATED ${state.data.modelSignals.updated_at}</p><h2>Every approved vendor.<br><em>One visible status.</em></h2></div><p>Each row separates observed version, archive cases and candidate sources. A candidate is not a case until its model attribution and concrete work are reviewed.</p></div><p class="signal-coverage-note">14 vendors now have at least three source-linked starter cases. NVIDIA has two concrete cases; one more specific work source is still needed. Version signals and candidate resources do not count as cases.</p><div class="signal-table-label"><span>VENDOR / REGION</span><span>LATEST VERSION SIGNAL</span><span>ARCHIVE / CANDIDATES</span><span>SOURCE</span></div><div class="signal-table">${rows}</div></section>`;
 };
 
 const about = () => `

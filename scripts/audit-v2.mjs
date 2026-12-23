@@ -26,7 +26,7 @@ const detailedRows = rows.map((row) => `### ${row.id}\n\n- Event: ${row.event_da
 const report = [
   '# V2 Media & Evidence Audit',
   '',
-  'Generated: 2026-12-21',
+  'Generated: 2026-12-23',
   '',
   '## Coverage',
   '',

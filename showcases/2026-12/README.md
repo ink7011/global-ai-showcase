@@ -2,7 +2,7 @@
 
 **What stood out this month?**
 
-This research archive retains 19 public works with a traceable source trail: 12 creator-reported builds and 7 official showcases. The homepage's lead surface is the separate GPT-6.3 Astra Top 10 model edition. A monthly archive records what was collected and verified in the month; a project's original date can be earlier, as with the GLM-4.5 research-agent entry. It does not try to make every approved vendor appear in the first month, and it does not treat a single demo as proof of a general model capability.
+This research archive retains 52 public works with a traceable source trail: 29 third-party/developer-reported builds and 23 official showcases. The homepage's lead surface is the separate GPT-6.3 Astra Top 10 model edition. A monthly archive records what was collected and verified in the month; a project's original date can be earlier, as with the GLM-4.5 research-agent entry. All 15 approved vendors now have at least one record; 14 have at least three and NVIDIA currently has two, and it does not treat a single demo as proof of a general model capability.
 
 ## What Stood Out This Month?
 
@@ -24,7 +24,7 @@ The strongest workflow pattern this month is a chain: a foundation model plans o
 
 ## Cross-model Observations
 
-This issue is not a model comparison. Fifteen vendors are in scope; eight currently have cases. GPT-6.3 Astra has more public works in the collected sources, while Gemini Helium, Qwen, DeepSeek, GLM, Kimi, Hunyuan and MiniMax appear through smaller official or creator-reported workflows. That difference is a function of discoverable sources and publication timing, not a ranking. The approved watchlist families remain open for future months until a source-backed work meets the inclusion standard.
+This issue is not a model comparison. Fifteen vendors are in scope; all fifteen approved vendors currently have cases. GPT-6.3 Astra has more public works in the collected sources, while Gemini Helium, Qwen, DeepSeek, GLM, Kimi, Hunyuan and MiniMax appear through smaller official or creator-reported workflows. That difference is a function of discoverable sources and publication timing, not a ranking. The approved watchlist families remain open for future months until a source-backed work meets the inclusion standard.
 
 ## Open Questions
 

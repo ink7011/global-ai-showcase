@@ -2,12 +2,101 @@
   "updated_at": "2026-12-23",
   "policy": "Candidates are source-backed starting points for human case review. They are not automatically promoted to showcase cases and do not prove model authorship.",
   "candidates": [
-    {"vendor_id":"anthropic","vendor":"Anthropic","model_signal":"Claude Opus 5.6 / Sonnet 5.6 / Haiku 5.5","case_type":"developer_tooling","title":"Claude Cookbooks","description":"Official cookbook with copyable recipes for Claude capabilities, tool use, RAG, multimodal workflows and integrations.","source_url":"https://github.com/anthropics/claude-cookbooks","media_url":"https://opengraph.githubassets.com/1/anthropics/claude-cookbooks","status":"candidate","why_not_case":"Developer resource collection; needs a specific work/demo and a narrower model-version attribution."},
-    {"vendor_id":"xai","vendor":"xAI","model_signal":"Grok 4.7","case_type":"developer_tooling","title":"xAI Cookbook","description":"Official runnable examples for Grok APIs: podcast generation, browser voice agents, mobile apps and live X analysis.","source_url":"https://github.com/xai-org/xai-cookbook","media_url":"https://github.com/user-attachments/assets/89b8b288-5d25-4424-a0a1-2348de64f31c","status":"candidate","why_not_case":"Cookbook has multiple examples; requires selecting a specific app and confirming the exact Grok model used."},
-    {"vendor_id":"meta","vendor":"Meta","model_signal":"Llama latest version pending","case_type":"developer_tooling","title":"Llama Cookbook","description":"Official recipes for inference, fine-tuning, RAG and end-to-end applications with the Llama model family.","source_url":"https://github.com/meta-llama/llama-cookbook","media_url":"https://opengraph.githubassets.com/1/meta-llama/llama-cookbook","status":"candidate","why_not_case":"Family-level cookbook; model-version and concrete work attribution still need narrowing."},
-    {"vendor_id":"mistral-ai","vendor":"Mistral AI","model_signal":"Mistral 5 Flash / Nano / Small 4","case_type":"open_model_release","title":"Mistral models and research","description":"Official model and research index currently names Mistral 5 Flash, Mistral 5 Nano, Mistral Small 4 and related releases.","source_url":"https://mistral.ai/models","media_url":"https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp","status":"candidate","why_not_case":"Official model page is a release source, not yet a single work with an inspectable output."},
-    {"vendor_id":"amazon","vendor":"Amazon","model_signal":"Nova 2 Lite / Nova 2 Sonic","case_type":"official_capability_demo","title":"Amazon Nova 2 model page","description":"Official Nova page currently surfaces Nova 2 Lite and Nova 2 Sonic as foundation model entries.","source_url":"https://aws.amazon.com/ai/generative-ai/nova/","media_url":null,"status":"candidate","why_not_case":"Needs a specific Nova work, demo or sample with an attributable output rather than a product page alone."},
-    {"vendor_id":"nvidia","vendor":"NVIDIA","model_signal":"Nemotron 3.5 Super VL","case_type":"open_model_release","title":"Nemotron 3.5 Super VL","description":"Official Nemotron page describes the latest multimodal/agentic model direction and links to model ecosystem resources.","source_url":"https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/","media_url":"https://www.nvidia.com/content/dam/en-zz/Solutions/ai-data-science/llama-nemotron/nemotron-3-og.jpg","status":"candidate","why_not_case":"Needs a specific runnable Nemotron work and exact version attribution."},
-    {"vendor_id":"cohere","vendor":"Cohere","model_signal":"Command A+ / Command A","case_type":"open_model_release","title":"Command A model catalog","description":"Official catalog lists Command A+, Command A, Command A Reasoning, Command A Vision and Command A Translate.","source_url":"https://docs.cohere.com/docs/models","media_url":"https://files.buildwithfern.com/cohere.docs.buildwithfern.com/346977d0e82f88b23da74f842e80460af9847cdcd7ac3c4eb2070df017b8824e/assets/images/672b039-cohere_docs_preview_image_1200x630_copy.jpg","status":"candidate","why_not_case":"Model catalog is not a concrete case; a source-backed Command A work must be selected."}
+    {
+      "vendor_id": "anthropic",
+      "vendor": "Anthropic",
+      "model_signal": "Claude Opus 5.6 / Sonnet 5.6 / Haiku 5.5",
+      "case_type": "developer_tooling",
+      "title": "Claude Cookbooks",
+      "description": "Official cookbook with copyable recipes for Claude capabilities, tool use, RAG, multimodal workflows and integrations.",
+      "source_url": "https://github.com/anthropics/claude-cookbooks",
+      "media_url": "https://opengraph.githubassets.com/1/anthropics/claude-cookbooks",
+      "status": "promoted_to_archive",
+      "why_not_case": "This source led to three concrete case records in data/projects.json; see the vendor archive cases before proposing a duplicate."
+    },
+    {
+      "vendor_id": "xai",
+      "vendor": "xAI",
+      "model_signal": "Grok 4.7",
+      "case_type": "developer_tooling",
+      "title": "xAI Cookbook",
+      "description": "Official runnable examples for Grok APIs: podcast generation, browser voice agents, mobile apps and live X analysis.",
+      "source_url": "https://github.com/xai-org/xai-cookbook",
+      "media_url": "https://github.com/user-attachments/assets/89b8b288-5d25-4424-a0a1-2348de64f31c",
+      "status": "promoted_to_archive",
+      "why_not_case": "This source led to three concrete case records in data/projects.json; see the vendor archive cases before proposing a duplicate."
+    },
+    {
+      "vendor_id": "meta",
+      "vendor": "Meta",
+      "model_signal": "Llama latest version pending",
+      "case_type": "developer_tooling",
+      "title": "Llama Cookbook",
+      "description": "Official recipes for inference, fine-tuning, RAG and end-to-end applications with the Llama model family.",
+      "source_url": "https://github.com/meta-llama/llama-cookbook",
+      "media_url": "https://opengraph.githubassets.com/1/meta-llama/llama-cookbook",
+      "status": "promoted_to_archive",
+      "why_not_case": "This source led to three concrete case records in data/projects.json; see the vendor archive cases before proposing a duplicate."
+    },
+    {
+      "vendor_id": "mistral-ai",
+      "vendor": "Mistral AI",
+      "model_signal": "Mistral 5 Flash / Nano / Small 4",
+      "case_type": "open_model_release",
+      "title": "Mistral models and research",
+      "description": "Official model and research index currently names Mistral 5 Flash, Mistral 5 Nano, Mistral Small 4 and related releases.",
+      "source_url": "https://mistral.ai/models",
+      "media_url": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+      "status": "promoted_to_archive",
+      "why_not_case": "This source led to three concrete case records in data/projects.json; see the vendor archive cases before proposing a duplicate."
+    },
+    {
+      "vendor_id": "amazon",
+      "vendor": "Amazon",
+      "model_signal": "Nova 2 Lite / Nova 2 Sonic",
+      "case_type": "official_capability_demo",
+      "title": "Amazon Nova 2 model page",
+      "description": "Official Nova page currently surfaces Nova 2 Lite and Nova 2 Sonic as foundation model entries.",
+      "source_url": "https://aws.amazon.com/ai/generative-ai/nova/",
+      "media_url": null,
+      "status": "promoted_to_archive",
+      "why_not_case": "This source led to three concrete case records in data/projects.json; see the vendor archive cases before proposing a duplicate."
+    },
+    {
+      "vendor_id": "nvidia",
+      "vendor": "NVIDIA",
+      "model_signal": "Nemotron 3.5 Super VL",
+      "case_type": "open_model_release",
+      "title": "Nemotron 3.5 Super VL",
+      "description": "Official Nemotron page describes the latest multimodal/agentic model direction and links to model ecosystem resources.",
+      "source_url": "https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/",
+      "media_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/ai-data-science/llama-nemotron/nemotron-3-og.jpg",
+      "status": "promoted_to_archive",
+      "why_not_case": "This source led to three concrete case records in data/projects.json; see the vendor archive cases before proposing a duplicate."
+    },
+    {
+      "vendor_id": "cohere",
+      "vendor": "Cohere",
+      "model_signal": "Command A+ / Command A",
+      "case_type": "open_model_release",
+      "title": "Command A model catalog",
+      "description": "Official catalog lists Command A+, Command A, Command A Reasoning, Command A Vision and Command A Translate.",
+      "source_url": "https://docs.cohere.com/docs/models",
+      "media_url": "https://files.buildwithfern.com/cohere.docs.buildwithfern.com/346977d0e82f88b23da74f842e80460af9847cdcd7ac3c4eb2070df017b8824e/assets/images/672b039-cohere_docs_preview_image_1200x630_copy.jpg",
+      "status": "promoted_to_archive",
+      "why_not_case": "This source led to three concrete case records in data/projects.json; see the vendor archive cases before proposing a duplicate."
+    },
+    {
+      "vendor_id": "nvidia",
+      "vendor": "NVIDIA",
+      "model_signal": "Nemotron 3.5 Super VL",
+      "case_type": "open_model_release",
+      "title": "Nemotron 3.5 Super VL discovery lead",
+      "description": "Official Nemotron landing page for the current model line.",
+      "source_url": "https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/",
+      "media_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/ai-data-science/llama-nemotron/nemotron-3-og.jpg",
+      "status": "candidate",
+      "why_not_case": "This is an official model/product overview rather than a specific worked example. One more distinct, source-backed case is required to reach three."
+    }
   ]
 }

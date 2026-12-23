@@ -5,7 +5,7 @@
 Global AI Showcase now has two complementary surfaces:
 
 - **Model Edition:** a compact Top 10 of public GPT-6.3 Astra works, ranked by public engagement order in the source index.
-- **Research Archive:** the complete 19-case December 2026 collection across the approved vendor scope.
+- **Research Archive:** the complete 52-case December 2026 collection across the approved vendor scope.
 
 ## Why Top 10?
 
