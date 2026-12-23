@@ -29,6 +29,7 @@ const mediaAssets = await readJson('data/media-assets.json');
 const editions = await readJson('data/model-editions.json');
 const pendingVendors = await readJson('data/pending-vendors.json');
 const modelSignals = await readJson('data/model-signals.json');
+const modelCandidates = await readJson('data/model-case-candidates.json');
 const months = await readJson('data/months.json');
 const december = await readJson('showcases/2026-12/index.json');
 
@@ -56,6 +57,12 @@ const projectIds = new Set();
 const mediaIds = new Set(mediaAssets.map((asset) => asset.id));
 if (!Array.isArray(editions) || editions.length === 0) fail('Model edition data is empty');
 if (!modelSignals || !Array.isArray(modelSignals.signals)) fail('Model signal data is missing');
+if (!modelCandidates || !Array.isArray(modelCandidates.candidates)) fail('Model case candidate data is missing');
+for (const candidate of modelCandidates.candidates) {
+  if (!vendors.some((vendor) => vendor.name === candidate.vendor)) fail(`Candidate vendor not approved: ${candidate.vendor}`);
+  if (!isUrl(candidate.source_url)) fail(`Candidate source is invalid: ${candidate.vendor}`);
+  if (candidate.status !== 'candidate') fail(`Candidate status must remain candidate: ${candidate.vendor}`);
+}
 for (const signal of modelSignals.signals) {
   if (!vendors.some((vendor) => vendor.name === signal.vendor)) fail(`Model signal vendor not approved: ${signal.vendor}`);
   if (!Number.isInteger(signal.case_count) || signal.case_count < 0) fail(`Invalid model signal case count: ${signal.model_id}`);

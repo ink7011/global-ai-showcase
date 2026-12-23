@@ -91,13 +91,14 @@ const modelWatchlist = () => {
   const signalCards = signals.map((item) => `
     <article class="signal-card ${item.edition_status === 'top10_published' ? 'signal-card-featured' : ''}">
       <div class="signal-meta"><span>${item.vendor}</span><span>${item.case_count} ${item.case_count === 1 ? 'case' : 'cases'}</span></div>
-      <h3>${item.model}</h3>
+      <h3>${item.latest_version}</h3>
       <p>${item.note}</p>
       <div class="signal-status">${signalStatusLabels[item.version_status] ?? item.edition_status.replaceAll('_', ' ')}</div>
       <a href="${item.source_url}" target="_blank" rel="noreferrer">${item.edition_status === 'top10_published' ? 'Open Top 10 edition' : 'View current source'} ↗</a>
     </article>
   `).join('');
-  return `<section class="model-watchlist wrap"><div class="watchlist-heading"><div><p class="eyebrow">LATEST MODEL SIGNALS / UPDATED ${state.data.modelSignals.updated_at}</p><h2>Many models.<br><em>Evidence in progress.</em></h2></div><p>All 15 approved vendors are tracked. Each version signal states what is known, what is current, and what still needs verification. A Top 10 appears only after ten eligible, source-backed works exist.</p></div><div class="signal-grid">${signalCards}</div></section>`;
+  const candidates = state.data.modelCandidates.candidates.map((item) => `<article class="candidate-card"><div class="signal-meta"><span>${item.vendor}</span><span>${item.case_type.replaceAll('_', ' ')}</span></div><h3>${item.title}</h3><p>${item.description}</p><a href="${item.source_url}" target="_blank" rel="noreferrer">Open candidate source ↗</a><small>${item.why_not_case}</small></article>`).join('');
+  return `<section class="model-watchlist wrap"><div class="watchlist-heading"><div><p class="eyebrow">LATEST MODEL SIGNALS / UPDATED ${state.data.modelSignals.updated_at}</p><h2>Many models.<br><em>Evidence in progress.</em></h2></div><p>All 15 approved vendors are tracked. Each version signal states what is known, what is current, and what still needs verification. A Top 10 appears only after ten eligible, source-backed works exist.</p></div><div class="signal-grid">${signalCards}</div><div class="candidate-heading"><span>CASE CANDIDATES / HUMAN REVIEW REQUIRED</span><p>These are real official or developer sources discovered today. They are not promoted to Showcase until a specific output, exact model attribution and media evidence are reviewed.</p></div><div class="candidate-grid">${candidates}</div></section>`;
 };
 
 const about = () => `

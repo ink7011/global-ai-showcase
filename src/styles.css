@@ -353,3 +353,13 @@ button { cursor: pointer; }
 .pending-vendors { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); }
 .pending-vendors > span:first-child { margin-right: 8px; color: var(--muted); font-family: var(--mono); font-size: 9px; }
 @media (max-width: 800px) { .signal-grid { grid-template-columns: 1fr 1fr; } .signal-card { min-height: 210px; } }
+.candidate-heading { display: flex; justify-content: space-between; gap: 30px; margin-top: 42px; padding-top: 15px; border-top: 1px solid var(--line); color: var(--muted); font-family: var(--mono); font-size: 9px; letter-spacing: .08em; text-transform: uppercase; }
+.candidate-heading p { max-width: 480px; margin: 0; font-family: var(--sans); font-size: 12px; letter-spacing: 0; text-transform: none; }
+.candidate-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 14px; }
+.candidate-card { padding: 14px; border: 1px dashed var(--line); }
+.candidate-card h3 { margin: 14px 0 7px; font-size: 16px; font-weight: 500; }
+.candidate-card p { min-height: 55px; margin: 0 0 13px; color: var(--muted); font-size: 11px; }
+.candidate-card a { display: block; color: var(--ink); font-family: var(--mono); font-size: 9px; text-decoration: none; text-transform: uppercase; }
+.candidate-card a:hover { color: var(--accent); }
+.candidate-card small { display: block; margin-top: 12px; color: var(--muted); font-size: 10px; }
+@media (max-width: 800px) { .candidate-heading { display: block; } .candidate-heading p { margin-top: 12px; } .candidate-grid { grid-template-columns: 1fr 1fr; } }
