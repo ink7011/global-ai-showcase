@@ -1,9 +1,11 @@
 import assert from 'node:assert/strict';
 import { emptyFilters, filterProjects, sortProjects } from '../src/utils/filters.js';
+import { displayModelName, latestModelsByVendor, modelCaseSummary, modelFilterIdsForProject } from '../src/utils/models.js';
 import { readFile } from 'node:fs/promises';
 
 const vendors = JSON.parse(await readFile('data/vendors.json', 'utf8'));
 const projects = JSON.parse(await readFile('data/projects.json', 'utf8'));
+const models = JSON.parse(await readFile('data/models.json', 'utf8'));
 const editions = JSON.parse(await readFile('data/model-editions.json', 'utf8'));
 const signals = JSON.parse(await readFile('data/model-signals.json', 'utf8'));
 
@@ -34,4 +36,14 @@ assert.equal(vendorCounts.get('nvidia'), 2, 'NVIDIA gap remains explicit rather 
 for (const vendorId of ['anthropic', 'xai', 'meta', 'mistral-ai', 'amazon', 'cohere', 'deepseek', 'alibaba', 'z-ai', 'moonshot-ai', 'tencent', 'minimax']) assert.ok(vendorCounts.get(vendorId) >= 3, `${vendorId} has at least three source-linked base cases`);
 assert.equal(projects.length, 52, 'monthly research archive preserves and extends all prior records');
 assert.equal(filterProjects(editionRecords, { ...base, model: 'gemini-helium' }).length, 0, 'archive model filter remains effective when explicitly used on edition records');
+const modelRecords = records.map((project) => ({ ...project, model_filter_ids: modelFilterIdsForProject(project, models) }));
+assert.equal(filterProjects(modelRecords, { ...base, model: 'claude-sonnet-5-6' }).length, 2, 'specific model filter includes exact and source-level Claude cases');
+assert.equal(filterProjects(modelRecords, { ...base, model: 'mistral-5-flash' }).length, 1, 'specific model filter includes a version-named Mistral source case');
+assert.equal(latestModelsByVendor(vendors, models).length, 15, 'model browser covers all approved vendors');
+const anthropicModels = latestModelsByVendor(vendors, models).find((entry) => entry.vendor.id === 'anthropic').models;
+assert.deepEqual(anthropicModels.map((model) => model.id), ['claude-opus-5-6', 'claude-sonnet-5-6'], 'model browser shows Anthropic latest two versions');
+const mistralModels = latestModelsByVendor(vendors, models).find((entry) => entry.vendor.id === 'mistral-ai').models;
+assert.deepEqual(mistralModels.map((model) => model.id), ['mistral-5-flash', 'mistral-5-nano'], 'model browser preserves latest-version order when release dates tie');
+assert.deepEqual(modelCaseSummary(modelRecords, models, models.find((model) => model.id === 'grok')), { exact: 0, related: 3, total: 3 }, 'model browser preserves Grok version uncertainty');
+assert.equal(displayModelName({ name: 'Qwen3.5 / Qwen family version verification pending' }), 'Qwen3.5 / Qwen version pending', 'display labels remove family wording without changing source data');
 console.log('Filter tests passed: defaults, month, showcase type, media type, region, combined filters, empty state and date sort.');

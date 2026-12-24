@@ -1,3 +1,5 @@
+import { modelFilterIdsForProject } from './models.js';
+
 const json = (url) => fetch(url).then((response) => {
   if (!response.ok) throw new Error(`Could not load ${url}`);
   return response.json();
@@ -20,7 +22,8 @@ export const loadData = async () => {
     projects: projects.map((project) => ({
       ...project,
       modelRecord: modelMap.get(project.model_id),
-      vendorRecord: vendorMap.get(project.vendor_id)
+      vendorRecord: vendorMap.get(project.vendor_id),
+      model_filter_ids: modelFilterIdsForProject(project, models)
     })),
     models,
     vendors,

@@ -1,4 +1,5 @@
 import { formatDate, labelize, mediaLabels, showcaseLabels } from '../utils/data.js';
+import { cleanModelLabel } from '../utils/models.js';
 
 const link = (url, label, primary = false) => url ? `<a class="card-link ${primary ? 'primary' : ''}" href="${url}" target="_blank" rel="noreferrer">${label} <span>↗</span></a>` : '';
 const mediaLabel = (project) => project.preview_type === 'unavailable' ? 'Preview unavailable' : mediaLabels[project.preview_type] ?? labelize(project.preview_type);
@@ -15,7 +16,7 @@ export const ProjectCard = (project, index = 0) => `
     <div class="card-body">
       <div class="card-meta"><span>${showcaseLabels[project.showcase_type]}</span><span>${formatDate(project.event_date)}</span></div>
       <button class="card-title" data-action="open-project" data-project-id="${project.id}">${project.title}</button>
-      <p class="card-model"><span class="vendor-mark">${project.vendor.slice(0, 1)}</span> ${project.model} <span class="muted">/ ${project.vendor}</span></p>
+      <p class="card-model"><span class="vendor-mark">${project.vendor.slice(0, 1)}</span> ${cleanModelLabel(project.model)} <span class="muted">/ ${project.vendor}</span></p>
       ${project.edition_rank ? `<p class="card-author">${project.author} ${project.author_handle ? `· ${project.author_handle}` : ''}</p>` : ''}
       <p class="card-description">${project.description}</p>
       <div class="tag-list">${project.capabilities.slice(0, 3).map((capability) => `<span>${labelize(capability)}</span>`).join('')}</div>

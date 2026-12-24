@@ -17,7 +17,7 @@ export const filterProjects = (projects, filters) => projects.filter((project) =
   const query = filters.query.trim().toLowerCase();
   const haystack = [project.title, project.description, project.model, project.vendor, project.country, ...project.capabilities].join(' ').toLowerCase();
   return (!filters.month || project.month === filters.month)
-    && (filters.model === 'all' || project.model_id === filters.model)
+    && (filters.model === 'all' || project.model_id === filters.model || project.model_filter_ids?.includes(filters.model))
     && (filters.vendor === 'all' || project.vendor_id === filters.vendor)
     && (filters.region === 'all' || project.vendorRecord?.region === filters.region || project.country.split(' / ').includes(filters.region))
     && (filters.capability === 'all' || project.capabilities.includes(filters.capability))

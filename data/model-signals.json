@@ -143,7 +143,7 @@
       "edition_id": null,
       "edition_status": "sample_incomplete",
       "source_url": "https://qwenlm.github.io/Qwen-Agent/",
-      "note": "Qwen-Agent remains a family-level developer tooling record; version-specific case attribution is not yet sufficient. The Research Archive now contains three vendor-linked starter cases; exact per-case model/version attribution is stated on each case record."
+      "note": "Qwen-Agent remains a vendor-level developer tooling record; version-specific case attribution is not yet sufficient. The Research Archive now contains three vendor-linked starter cases; exact per-case model/version attribution is stated on each case record."
     },
     {
       "model_id": "glm",

@@ -1,4 +1,5 @@
 import { evidenceLabels, formatDate, labelize, mediaLabels, showcaseLabels } from '../utils/data.js';
+import { cleanModelLabel } from '../utils/models.js';
 
 const detailLink = (url, label) => url ? `<a class="detail-link" href="${url}" target="_blank" rel="noreferrer"><span>${label}</span><b>↗</b></a>` : '';
 const media = (project) => {
@@ -20,7 +21,7 @@ export const ProjectDetail = (project) => `
       <div class="detail-content">
         <div class="card-meta"><span>${showcaseLabels[project.showcase_type]}</span><span>${formatDate(project.event_date)}</span></div>
         <h2 id="detail-title">${project.title}</h2>
-        <p class="detail-model">${project.model} <span>/</span> ${project.vendor}</p>
+        <p class="detail-model">${cleanModelLabel(project.model)} <span>/</span> ${project.vendor}</p>
         <p class="detail-lede">${project.description}</p>
         <div class="detail-cta">${detailLink(project.demo?.url, 'Open live demo')}${detailLink(project.video?.url, 'Watch video')}${detailLink(project.github_url, 'View GitHub')}${detailLink(project.original_post_url || project.source_url, 'Original source')}${detailLink(project.recipe_url, 'How it was made / recipe')}</div>
         ${project.edition_rank === 3 ? '<p class="media-note">Video clip link is currently unavailable; showing the original post preview and attribution trail.</p>' : ''}
